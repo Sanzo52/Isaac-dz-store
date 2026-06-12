@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>ISAAC STORE — Boutique Algerienne de Luxe</title>
+<meta name="description" content="ISAAC STORE — Montres, lunettes, parfums et maroquinerie de luxe en Algerie. Livraison 69 wilayas, paiement a la livraison.">
+<meta name="theme-color" content="#0a0a0e">
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=88" fetchpriority="high">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700&display=swap"></noscript>
+<style>
+/* ═══ ISAAC STORE — ULTRA FAST GLASS THEME ═══ */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#060608;--bg1:#0a0a0e;--bg2:#0e0e14;
+  --g1:rgba(255,255,255,.08);--g2:rgba(255,255,255,.05);--g3:rgba(255,255,255,.025);
+  --b1:rgba(255,255,255,.13);--b2:rgba(255,255,255,.07);--b3:rgba(255,255,255,.04);
+  --w0:#fff;--w1:rgba(255,255,255,.88);--w2:rgba(255,255,255,.55);--w3:rgba(255,255,255,.32);--w4:rgba(255,255,255,.1);
+  --grn:#34d399;--red:#f87171;
+  --nav:62px;
+  --r1:18px;--r2:12px;--r3:8px;--r4:5px;
+  --S:'Playfair Display',Georgia,serif;
+  --I:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+  --blur:blur(14px) saturate(160%);
+  --ease:cubic-bezier(.4,0,.2,1);
+}
+html{height:100%;scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+body{font-family:var(--I);background:var(--bg);color:var(--w1);overflow-x:hidden;min-height:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;line-height:1.5}
+[dir=rtl]{font-family:'Tajawal',sans-serif}
+[dir=rtl] body{font-family:'Tajawal',sans-serif}
+a,button,input,select,textarea{color:inherit;text-decoration:none;background:none;border:none;outline:none;font-family:inherit;font-size:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover;background:#0a0a0e}
+::selection{background:rgba(255,255,255,.2);color:#fff}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:#060608}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,.32)}
+
+/* ═══ STATIC LUMINOUS BACKGROUND (no JS animation) ═══ */
+#BG{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse 1200px 800px at 20% 10%,rgba(255,255,255,.04),transparent 50%),radial-gradient(ellipse 1000px 700px at 80% 90%,rgba(200,180,255,.025),transparent 50%),#060608}
+#BG::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.014) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.014) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+#BG::after{content:'';position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E")}
+
+/* ═══ LOADER (one-shot, no JS interval) ═══ */
+#LDR{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .7s,visibility .7s}
+#LDR.x{opacity:0;visibility:hidden;pointer-events:none}
+.ldr-ring{width:48px;height:48px;border:1px solid rgba(255,255,255,.08);border-top-color:rgba(255,255,255,.7);border-radius:50%;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ldr-name{font-family:var(--S);font-size:28px;font-weight:900;letter-spacing:7px;color:#fff;animation:fadeIn .6s .15s both}
+.ldr-tag{font-size:9px;letter-spacing:5px;color:var(--w3);font-weight:500;text-transform:uppercase;animation:fadeIn .6s .3s both}
+.ldr-bar{width:120px;height:1px;background:rgba(255,255,255,.08);overflow:hidden;animation:fadeIn .5s .4s both}
+.ldr-fill{height:100%;width:100%;background:linear-gradient(90deg,transparent,#fff,transparent);animation:shimmer 1.4s linear infinite}
+.ldr-pct{font-size:9px;letter-spacing:3px;color:var(--w3);font-weight:600}
+@keyframes shimmer{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ═══ TICKER (CSS-only) ═══ */
+.ticker{overflow:hidden;background:rgba(255,255,255,.02);border-bottom:1px solid rgba(255,255,255,.04);padding:8px 0;position:relative;z-index:3;contain:layout style}
+.tick-t{display:flex;gap:48px;white-space:nowrap;animation:ticka 40s linear infinite;width:max-content;will-change:transform}
+.tick-item{display:inline-flex;align-items:center;gap:10px;font-size:9px;letter-spacing:3.5px;color:rgba(255,255,255,.3);text-transform:uppercase;font-weight:500}
+.tick-d{width:3px;height:3px;background:rgba(255,255,255,.2);border-radius:50%;flex-shrink:0}
+@keyframes ticka{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ═══ NAVBAR ═══ */
+#NAV{position:fixed;top:0;left:0;right:0;z-index:500;height:var(--nav);display:flex;align-items:center;padding:0 40px;gap:16px;transition:background .35s,border-color .35s,backdrop-filter .35s;border-bottom:1px solid transparent;contain:layout style}
+#NAV.solid{background:rgba(6,6,8,.85);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border-bottom-color:var(--b2)}
+.nlogo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.nlogo-mark{width:32px;height:32px;border:1px solid var(--b1);border-radius:7px;display:grid;place-items:center;background:var(--g3)}
+.nlogo-mark svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:1.5}
+.nlogo-name{font-family:var(--S);font-size:15px;font-weight:900;letter-spacing:4px;color:#fff}
+.nlinks{display:flex;align-items:center;gap:0;margin:0 auto}
+.nlink{font-size:10.5px;letter-spacing:2.2px;color:var(--w3);padding:7px 12px;border-radius:6px;transition:color .2s,background .2s;text-transform:uppercase;font-weight:600;position:relative}
+.nlink::after{content:'';position:absolute;bottom:2px;left:12px;right:12px;height:1px;background:#fff;transform:scaleX(0);transition:transform .25s var(--ease);transform-origin:center}
+.nlink:hover,.nlink.on{color:#fff}
+.nlink:hover::after,.nlink.on::after{transform:scaleX(1)}
+.nright{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.nlang-wrap{position:relative}
+.nlang-btn{display:flex;align-items:center;gap:5px;background:var(--g1);border:1px solid var(--b1);border-radius:7px;padding:6px 11px;font-size:10px;letter-spacing:2px;color:var(--w2);font-weight:700;transition:background .2s,color .2s,border-color .2s}
+.nlang-btn:hover{background:var(--g2);color:#fff;border-color:rgba(255,255,255,.18)}
+.nlang-btn svg{width:11px;height:11px;stroke:var(--w3);fill:none;stroke-width:2;transition:transform .2s}
+.nlang-wrap.open .nlang-btn svg:last-child{transform:rotate(180deg)}
+.nlang-dd{position:absolute;top:calc(100% + 8px);right:0;background:rgba(8,8,10,.97);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--b1);border-radius:11px;padding:5px;min-width:148px;opacity:0;visibility:hidden;transform:translateY(-6px) scale(.97);transition:opacity .2s,transform .2s,visibility .2s;z-index:600;box-shadow:0 20px 50px rgba(0,0,0,.7)}
+.nlang-wrap.open .nlang-dd{opacity:1;visibility:visible;transform:none}
+.nldd{display:flex;align-items:center;justify-content:space-between;padding:8px 11px;border-radius:6px;font-size:12px;color:var(--w2);font-weight:500;transition:background .15s,color .15s;border:1px solid transparent;width:100%;text-align:left}
+.nldd:hover,.nldd.on{background:rgba(255,255,255,.06);color:#fff;border-color:var(--b2)}
+.nldd-code{font-size:9px;letter-spacing:2px;color:var(--w3);font-weight:700}
+.nldd.on .nldd-code{color:var(--w2)}
+.nldd-sep{height:1px;background:var(--b3);margin:3px 0}
+.nicn{width:34px;height:34px;background:var(--g1);border:1px solid var(--b1);border-radius:7px;display:grid;place-items:center;transition:background .2s,border-color .2s;position:relative}
+.nicn:hover{background:var(--g2);border-color:rgba(255,255,255,.2)}
+.nicn svg{width:14px;height:14px;stroke:var(--w2);fill:none;stroke-width:1.5;transition:stroke .2s}
+.nicn:hover svg{stroke:#fff}
+.cart-ct{position:absolute;top:-5px;right:-5px;min-width:17px;height:17px;padding:0 4px;background:#fff;border-radius:10px;font-size:9px;font-weight:800;color:#000;display:grid;place-items:center;border:1.5px solid var(--bg1);transform:scale(0);transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.cart-ct.on{transform:scale(1)}
+.nham{display:none;width:34px;height:34px;background:var(--g1);border:1px solid var(--b1);border-radius:7px;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.nham span{display:block;width:15px;height:1.5px;background:var(--w2);transition:background .2s}
+.nham:hover span{background:#fff}
+@media(max-width:820px){.nlinks,.nlang-wrap{display:none}#NAV{padding:0 16px}.nham{display:flex}}
+
+/* ═══ DRAWER ═══ */
+#DRW{position:fixed;inset:0;z-index:700;background:rgba(6,6,8,.97);backdrop-filter:blur(40px) saturate(180%);-webkit-backdrop-filter:blur(40px) saturate(180%);transform:translateX(100%);transition:transform .35s var(--ease);display:flex;flex-direction:column;padding:80px 28px 40px;border-left:1px solid var(--b2);overflow-y:auto}
+#DRW.open{transform:none}
+.drw-x{position:absolute;top:14px;right:14px;width:36px;height:36px;background:var(--g1);border:1px solid var(--b2);border-radius:8px;display:grid;place-items:center;font-size:16px;color:var(--w2);transition:color .2s,background .2s}
+.drw-x:hover{color:#fff;background:var(--g2)}
+.drw-lnk{font-family:var(--S);font-size:24px;font-weight:800;letter-spacing:2px;color:var(--w3);padding:11px 0;border-bottom:1px solid var(--b3);display:block;transition:color .2s,padding-left .2s}
+.drw-lnk:hover{color:#fff;padding-left:6px}
+[dir=rtl] .drw-lnk:hover{padding-left:0;padding-right:6px}
+.drw-lang{display:flex;gap:6px;margin-top:20px;flex-wrap:wrap}
+.drw-lb{padding:9px 14px;background:var(--g2);border:1px solid var(--b2);border-radius:7px;font-size:10px;letter-spacing:2px;color:var(--w3);font-weight:600;transition:background .2s,color .2s,border-color .2s}
+.drw-lb.on{background:rgba(255,255,255,.09);border-color:var(--b1);color:#fff}
+.drw-cart{display:flex;align-items:center;justify-content:space-between;margin-top:16px;background:var(--g1);border:1px solid var(--b1);border-radius:10px;padding:13px 16px;color:var(--w2);font-size:11px;letter-spacing:2px;font-weight:600;text-transform:uppercase;transition:background .2s,color .2s}
+.drw-cart:hover{background:var(--g2);color:#fff}
+
+/* ═══ PAGE SYSTEM ═══ */
+.page{display:none;position:relative;z-index:2}
+.page.on{display:block;animation:pgIn .4s var(--ease) both}
+@keyframes pgIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ═══ LAYOUT ═══ */
+.wrap{max-width:1220px;margin:0 auto;padding:0 40px}
+.sec{padding:80px 0;content-visibility:auto;contain-intrinsic-size:600px}
+@media(max-width:768px){.wrap{padding:0 16px}.sec{padding:52px 0}}
+
+/* ═══ SECTION HEADER ═══ */
+.sh{margin-bottom:42px}
+.sh-eye{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+.sh-bar{width:18px;height:1px;background:rgba(255,255,255,.25)}
+.sh-tag{font-size:9px;letter-spacing:4px;color:var(--w3);text-transform:uppercase;font-weight:600}
+.sh-title{font-family:var(--S);font-size:clamp(24px,3.8vw,46px);font-weight:900;color:#fff;letter-spacing:-1px;line-height:1.06}
+.sh-body{font-size:14.5px;color:var(--w2);line-height:1.7;margin-top:9px;max-width:520px;font-weight:300}
+[dir=rtl] .sh-body{font-size:14px}
+
+/* ═══ GLASS BUTTONS ═══ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:10px;font-size:11px;letter-spacing:2px;font-weight:700;text-transform:uppercase;transition:background .25s,box-shadow .25s,border-color .25s,color .25s;position:relative;overflow:hidden;white-space:nowrap}
+.btn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.1),transparent);transition:left .6s;pointer-events:none}
+.btn:hover::before{left:100%}
+.btn-w{background:#fff;color:#000;border:1px solid #fff}
+.btn-w:hover{background:rgba(255,255,255,.92);box-shadow:0 0 36px rgba(255,255,255,.18),0 8px 26px rgba(0,0,0,.4)}
+.btn-g{background:var(--g1);border:1px solid var(--b1);color:var(--w1)}
+.btn-g:hover{background:var(--g2);border-color:rgba(255,255,255,.18);color:#fff}
+
+/* ════════════════════════════
+   HERO
+════════════════════════════ */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 380px;align-items:center;gap:48px;padding:calc(var(--nav) + 28px) 40px 56px;max-width:1220px;margin:0 auto}
+.hero-ey{display:inline-flex;align-items:center;gap:7px;background:var(--g2);border:1px solid var(--b1);border-radius:100px;padding:5px 13px;font-size:9px;letter-spacing:3.5px;color:var(--w2);text-transform:uppercase;font-weight:600;margin-bottom:20px}
+.hero-live{width:6px;height:6px;background:var(--grn);border-radius:50%;box-shadow:0 0 0 3px rgba(52,211,153,.18);animation:live 2s ease infinite;flex-shrink:0}
+@keyframes live{50%{box-shadow:0 0 0 6px rgba(52,211,153,0)}}
+.hero-h1{font-family:var(--S);font-size:clamp(46px,8vw,92px);font-weight:900;line-height:.92;letter-spacing:-3px;color:#fff;margin-bottom:2px}
+.hero-h2{font-family:var(--S);font-size:clamp(13px,1.6vw,20px);letter-spacing:9px;color:var(--w3);font-weight:400;margin-bottom:22px;font-style:italic}
+.hero-p{font-size:15px;line-height:1.75;color:var(--w2);max-width:440px;margin-bottom:32px;font-weight:300}
+[dir=rtl] .hero-p{font-size:14px;font-style:normal}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:48px}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--b1);border-radius:var(--r2);overflow:hidden;background:var(--g2);position:relative;contain:layout}
+.hero-stats::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent)}
+.hst{padding:15px 10px;text-align:center;border-right:1px solid var(--b2);transition:background .2s}
+.hst:last-child{border-right:none}
+.hst:hover{background:rgba(255,255,255,.04)}
+.hst-v{font-family:var(--S);font-size:21px;font-weight:900;color:#fff}
+.hst-l{font-size:8px;letter-spacing:2px;color:var(--w3);margin-top:3px;text-transform:uppercase;font-weight:500}
+.showcase{background:rgba(10,10,14,.96);border:1px solid var(--b1);border-radius:var(--r1);overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.1);will-change:transform;transition:transform .5s var(--ease)}
+.showcase:hover{transform:translateY(-4px)}
+.sc-shine{position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);z-index:2}
+.sc-img{aspect-ratio:1.02;overflow:hidden;position:relative;flex-shrink:0;background:#0e0e14}
+.sc-img img{transition:opacity .35s;background:#0e0e14}
+.sc-img-ov{position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.85));pointer-events:none}
+.sc-body{padding:14px 18px 18px;position:relative}
+.sc-cat{font-size:8px;letter-spacing:3.5px;color:var(--w3);text-transform:uppercase;font-weight:600;margin-bottom:5px}
+.sc-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sc-name{font-family:var(--S);font-size:15px;font-weight:800;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sc-price{font-size:13px;color:#fff;font-weight:700;flex-shrink:0}
+.sc-nav{display:flex;gap:5px;margin-top:10px}
+.scd{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.16);border:none;padding:0;transition:all .25s;cursor:pointer}
+.scd.on{background:#fff;width:20px;border-radius:3px}
+.hfloat{position:absolute;right:-14px;background:rgba(5,5,7,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--b1);border-radius:10px;padding:7px 12px;z-index:5;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.hfloat:nth-child(1){top:8%}
+.hfloat:nth-child(2){top:44%}
+.hfloat:nth-child(3){bottom:14%}
+.hf-v{font-size:10px;font-weight:800;color:#fff}
+.hf-s{font-size:7.5px;letter-spacing:2px;color:var(--w3);margin-top:1px;text-transform:uppercase;font-weight:500}
+@media(max-width:980px){.hero{grid-template-columns:1fr;padding:calc(var(--nav) + 18px) 16px 48px;gap:28px}.showcase{max-width:340px;margin:0 auto}.hfloat{display:none}.hero-stats{grid-template-columns:1fr 1fr}}
+
+/* ════════════════════════════
+   CATEGORIES
+════════════════════════════ */
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cat-c{position:relative;overflow:hidden;border-radius:var(--r2);border:1px solid var(--b1);aspect-ratio:1.05;transition:transform .35s var(--ease),border-color .25s,box-shadow .25s;box-shadow:0 4px 20px rgba(0,0,0,.4);will-change:transform}
+.cat-c::after{content:'';position:absolute;inset:0;background:linear-gradient(165deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.5) 50%,rgba(0,0,0,.92) 100%);z-index:1;pointer-events:none}
+.cat-c:hover{border-color:rgba(255,255,255,.2);transform:translateY(-5px);box-shadow:0 24px 50px rgba(0,0,0,.7)}
+.cat-c:hover img{transform:scale(1.06)}
+.cat-c img{position:absolute;inset:0;transition:transform .5s var(--ease);background:#0a0a0e}
+.cat-body{position:absolute;bottom:0;left:0;right:0;padding:18px;z-index:2}
+.cat-lbl{font-size:8px;letter-spacing:4px;color:var(--w2);text-transform:uppercase;font-weight:600;margin-bottom:3px}
+.cat-name{font-family:var(--S);font-size:20px;font-weight:800;color:#fff}
+.cat-cnt{font-size:11.5px;color:var(--w2);margin-top:2px}
+.cat-arr{position:absolute;top:12px;right:12px;z-index:2;width:28px;height:28px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12px;opacity:0;transform:translateY(-3px) scale(.85);transition:opacity .25s,transform .25s}
+.cat-c:hover .cat-arr{opacity:1;transform:none}
+@media(max-width:640px){.cats{grid-template-columns:1fr}.cat-c{aspect-ratio:1.6}}
+
+/* ════════════════════════════
+   PRODUCT CARD
+════════════════════════════ */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:12px}
+.pcard{background:rgba(10,10,14,.94);border:1px solid var(--b1);border-radius:var(--r2);overflow:hidden;transition:transform .35s var(--ease),border-color .25s,box-shadow .25s;position:relative;box-shadow:0 4px 20px rgba(0,0,0,.4);will-change:transform;contain:layout}
+.pcard:hover{border-color:rgba(255,255,255,.2);transform:translateY(-7px);box-shadow:0 26px 55px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.03)}
+.pci{position:relative;aspect-ratio:1.05;overflow:hidden;background:#0e0e14}
+.pci img{transition:transform .5s var(--ease);background:#0e0e14}
+.pcard:hover .pci img{transform:scale(1.06)}
+.pci-ov{position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.7));pointer-events:none}
+.pbas{position:absolute;top:9px;left:9px;right:9px;display:flex;justify-content:space-between;align-items:flex-start;gap:6px;z-index:2}
+.ba{display:inline-flex;padding:4px 8px;border-radius:4px;font-size:7.5px;letter-spacing:.8px;font-weight:700;text-transform:uppercase;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.ba-c{background:rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.55)}
+.ba-in{background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.25);color:var(--grn)}
+.ba-out{background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.22);color:var(--red)}
+.ba-new{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff}
+.pchint{position:absolute;inset:0;z-index:3;display:grid;place-items:center;opacity:0;transition:opacity .2s;background:rgba(0,0,0,.22);pointer-events:none}
+.pcard:hover .pchint{opacity:1}
+.pchint-pill{background:rgba(0,0,0,.9);border:1px solid rgba(255,255,255,.22);padding:8px 18px;border-radius:4px;font-size:9.5px;letter-spacing:3px;color:#fff;text-transform:uppercase;font-weight:700}
+.pcb{padding:13px}
+.pcb-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;gap:6px}
+.pcb-brand{font-size:8px;letter-spacing:2.5px;color:var(--w3);text-transform:uppercase;font-weight:600}
+.pcb-stars{font-size:10px;color:rgba(250,200,50,.85)}
+.pcb-name{font-family:var(--S);font-size:15px;font-weight:800;color:#fff;margin-bottom:4px;letter-spacing:-.2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pcb-desc{font-size:12.5px;color:var(--w2);line-height:1.5;margin-bottom:11px;font-weight:300;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pcb-foot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pcb-price{font-family:var(--S);font-size:15px;color:#fff;font-weight:900;line-height:1.1}
+.pcb-price small{font-size:9px;color:var(--w3);font-weight:400;font-family:var(--I);display:block;margin-top:1px}
+.pcb-add{background:var(--g1);border:1px solid var(--b1);padding:7px 12px;border-radius:6px;font-size:9.5px;letter-spacing:1.5px;color:var(--w1);transition:background .2s,color .2s,border-color .2s;font-weight:700;text-transform:uppercase;flex-shrink:0}
+.pcb-add:hover{background:var(--g2);color:#fff;border-color:rgba(255,255,255,.2)}
+.pcb-add:disabled{opacity:.3;cursor:not-allowed}
+
+/* ════════════════════════════
+   POPULARES
+════════════════════════════ */
+.pop-hero{padding:calc(var(--nav) + 42px) 0 40px;border-bottom:1px solid var(--b2);margin-bottom:42px;content-visibility:auto}
+.pop-live-badge{display:inline-flex;align-items:center;gap:7px;background:var(--g2);border:1px solid var(--b1);border-radius:100px;padding:5px 12px;font-size:9px;letter-spacing:3px;color:var(--w2);text-transform:uppercase;font-weight:600;margin-bottom:12px}
+.pop-live-d{width:5px;height:5px;background:var(--grn);border-radius:50%;box-shadow:0 0 0 3px rgba(52,211,153,.18);animation:live 2s ease infinite}
+
+/* ════════════════════════════
+   CATALOGUE
+════════════════════════════ */
+.frow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.fpills{display:flex;gap:5px;flex-wrap:wrap}
+.fp{padding:7px 15px;border-radius:100px;background:var(--g2);border:1px solid var(--b2);font-size:10px;letter-spacing:2px;color:var(--w3);transition:background .2s,color .2s,border-color .2s;text-transform:uppercase;font-weight:700}
+.fp:hover{background:var(--g1);border-color:var(--b1);color:#fff}
+.fp.on{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff}
+.sor{display:flex;align-items:center;gap:7px;font-size:9px;letter-spacing:2px;color:var(--w3);text-transform:uppercase;font-weight:600}
+.ssel{background:var(--g2);border:1px solid var(--b2);border-radius:6px;padding:7px 10px;font-size:9px;color:var(--w2);transition:border-color .2s,color .2s}
+.ssel:hover{color:#fff;border-color:rgba(255,255,255,.18)}
+.ssel option{background:var(--bg1);color:#fff}
+
+/* ════════════════════════════
+   ABOUT
+════════════════════════════ */
+.about-g{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:52px}
+.af-wrap{position:relative}
+.af-frame{background:rgba(10,10,14,.92);border:1px solid var(--b1);border-radius:var(--r1);overflow:hidden;aspect-ratio:.9;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.af-photo{position:absolute;inset:0;opacity:.32}
+.af-photo img{background:#0a0a0e}
+.af-ov{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.06),transparent 55%)}
+.af-cors{position:absolute;inset:12px;pointer-events:none}
+.afc{position:absolute;width:16px;height:16px;border-color:rgba(255,255,255,.2);border-style:solid}
+.afc.tl{top:0;left:0;border-width:1px 0 0 1px}.afc.tr{top:0;right:0;border-width:1px 1px 0 0}
+.afc.bl{bottom:0;left:0;border-width:0 0 1px 1px}.afc.br{bottom:0;right:0;border-width:0 1px 1px 0}
+.af-inner{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;text-align:center;gap:16px}
+.af-logo{font-family:var(--S);font-size:15px;letter-spacing:6px;color:rgba(255,255,255,.55);font-weight:900}
+.af-since{font-size:8px;letter-spacing:3.5px;color:var(--w3);text-transform:uppercase;font-weight:500}
+.af-mini{display:grid;grid-template-columns:1fr 1fr;gap:7px;width:100%}
+.afm{background:var(--g2);border:1px solid var(--b2);border-radius:8px;padding:11px}
+.afm-v{font-family:var(--S);font-size:20px;font-weight:900;color:#fff}
+.afm-l{font-size:7px;letter-spacing:2px;color:var(--w3);margin-top:2px;text-transform:uppercase;font-weight:500}
+.af-badge{position:absolute;bottom:-10px;right:-10px;background:rgba(3,3,5,.95);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--b1);border-radius:var(--r2);padding:12px 16px;box-shadow:0 16px 40px rgba(0,0,0,.6)}
+.afb-v{font-family:var(--S);font-size:26px;font-weight:900;color:#fff}
+.afb-l{font-size:7.5px;letter-spacing:2.5px;color:var(--w3);margin-top:2px;text-transform:uppercase;font-weight:500}
+.about-txt p{font-size:15px;line-height:1.78;color:var(--w2);margin-bottom:13px;font-weight:300}
+[dir=rtl] .about-txt p{font-size:14px}
+.af-feats{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:8px}
+.af-feat{background:var(--g2);border:1px solid var(--b2);border-radius:var(--r2);padding:15px;transition:background .2s,border-color .2s,transform .2s}
+.af-feat:hover{background:var(--g1);border-color:var(--b1);transform:translateY(-2px)}
+.af-feat-ico{font-size:18px;margin-bottom:7px}
+.af-feat-t{font-size:10.5px;letter-spacing:1.5px;color:#fff;font-weight:700;margin-bottom:3px;text-transform:uppercase}
+.af-feat-d{font-size:12px;color:var(--w2);line-height:1.5;font-weight:300}
+.stats-r{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.stb{background:var(--g2);border:1px solid var(--b2);border-radius:var(--r2);padding:20px;text-align:center;transition:background .2s,border-color .2s}
+.stb:hover{background:var(--g1);border-color:var(--b1)}
+.stb-v{font-family:var(--S);font-size:26px;font-weight:900;color:#fff}
+.stb-l{font-size:8px;letter-spacing:2px;color:var(--w3);margin-top:3px;text-transform:uppercase;font-weight:500}
+@media(max-width:768px){.about-g{grid-template-columns:1fr;gap:32px}.af-wrap{display:none}.af-feats{grid-template-columns:1fr}.stats-r{grid-template-columns:1fr 1fr}}
+
+/* ════════════════════════════
+   CONTACT
+════════════════════════════ */
+.cong{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.con-h1{font-family:var(--S);font-size:clamp(24px,3.8vw,42px);font-weight:900;color:#fff;line-height:1.08;margin-bottom:9px;letter-spacing:-1px}
+.con-sub{font-size:14px;color:var(--w2);line-height:1.72;margin-bottom:24px;font-weight:300}
+.con-cards{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:18px}
+.cc-card{background:var(--g2);border:1px solid var(--b2);border-radius:var(--r2);padding:14px;transition:background .2s,border-color .2s,transform .2s;cursor:pointer}
+.cc-card:hover{background:var(--g1);border-color:var(--b1);transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.cc-lbl{font-size:7.5px;letter-spacing:3px;color:var(--w3);text-transform:uppercase;font-weight:600;margin-bottom:5px;display:flex;align-items:center;gap:5px}
+.cc-val{font-family:var(--S);font-size:13px;font-weight:700;color:var(--w1)}
+.soc-r{display:flex;gap:8px}
+.soc-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:12px;border-radius:var(--r2);font-size:11px;letter-spacing:2px;font-weight:700;text-transform:uppercase;transition:transform .2s,box-shadow .2s,filter .2s}
+.soc-btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.soc-wa{background:linear-gradient(135deg,#0d6e34,#22c55e);color:#fff}
+.soc-wa:hover{box-shadow:0 12px 28px rgba(34,197,94,.25)}
+.soc-ig{background:linear-gradient(135deg,#5b21b6,#dc2626,#d97706);color:#fff}
+.soc-ig:hover{box-shadow:0 12px 28px rgba(220,38,38,.25)}
+.cform{background:rgba(8,8,10,.96);border:1px solid var(--b1);border-radius:var(--r1);padding:28px;position:relative;box-shadow:0 18px 50px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.06)}
+.cform::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent)}
+.cform-title{font-family:var(--S);font-size:18px;font-weight:900;color:#fff;margin-bottom:20px;letter-spacing:-.3px}
+.fgr{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.fg{margin-bottom:11px}
+.fg label{display:block;font-size:8px;letter-spacing:3px;color:var(--w3);text-transform:uppercase;font-weight:700;margin-bottom:5px}
+.fg input,.fg select,.fg textarea{width:100%;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:7px;padding:11px 12px;color:#fff;font-size:14px;transition:border-color .2s,box-shadow .2s,background .2s}
+[dir=rtl] .fg input,[dir=rtl] .fg textarea,[dir=rtl] .mf input{font-family:'Tajawal',sans-serif}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:rgba(255,255,255,.22);box-shadow:0 0 0 3px rgba(255,255,255,.04);background:rgba(255,255,255,.05)}
+.fg select option{background:var(--bg1);color:#fff}
+.fg textarea{resize:none;height:80px}
+@media(max-width:768px){.cong{grid-template-columns:1fr;gap:28px}.con-cards{grid-template-columns:1fr}.fgr{grid-template-columns:1fr}.cform{padding:20px}}
+
+/* ════════════════════════════
+   FOOTER
+════════════════════════════ */
+footer{border-top:1px solid var(--b2);padding:26px 0;position:relative;z-index:2}
+.ft-in{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.ft-logo{font-family:var(--S);font-size:14px;letter-spacing:3px;color:rgba(255,255,255,.28);font-weight:900}
+.ft-sub{font-size:7px;letter-spacing:2.5px;color:rgba(255,255,255,.14);margin-top:2px;text-transform:uppercase}
+.ft-links{display:flex;gap:18px;flex-wrap:wrap}
+.ft-links a{font-size:9.5px;letter-spacing:2px;color:var(--w3);transition:color .2s;text-transform:uppercase;font-weight:500}
+.ft-links a:hover{color:#fff}
+.ft-copy{font-size:9px;color:rgba(255,255,255,.18);font-weight:500}
+@media(max-width:600px){.ft-links{display:none}}
+
+/* ════════════════════════════
+   FLOAT BUTTONS
+════════════════════════════ */
+.flt-g{position:fixed;bottom:20px;right:18px;z-index:400;display:flex;flex-direction:column;gap:7px}
+.flt-b{width:44px;height:44px;border-radius:50%;border:none;display:grid;place-items:center;transition:transform .25s,box-shadow .25s,filter .25s;box-shadow:0 4px 16px rgba(0,0,0,.5)}
+.flt-b:hover{transform:scale(1.1) translateY(-2px);filter:brightness(1.1)}
+.flt-wa{background:linear-gradient(135deg,#0d6e34,#22c55e)}
+.flt-ig{background:linear-gradient(135deg,#5b21b6,#dc2626,#d97706)}
+.flt-tt{background:linear-gradient(135deg,#000,#06b6d4)}
+
+/* ════════════════════════════
+   SEARCH OVERLAY
+════════════════════════════ */
+#SOV{position:fixed;inset:0;z-index:800;background:rgba(6,6,8,.97);backdrop-filter:blur(40px) saturate(180%);-webkit-backdrop-filter:blur(40px) saturate(180%);display:none;flex-direction:column;align-items:center;padding:96px 18px 18px;overflow-y:auto}
+#SOV.on{display:flex}
+.sw{width:100%;max-width:600px}
+.siw{position:relative}
+.siw svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:17px;height:17px;stroke:rgba(255,255,255,.32);fill:none;stroke-width:1.5}
+#SINP{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--b1);border-radius:11px;padding:15px 15px 15px 42px;font-family:var(--S);font-size:19px;color:#fff}
+#SINP::placeholder{color:rgba(255,255,255,.18)}
+#SINP:focus{border-color:rgba(255,255,255,.22)}
+.s-close{position:absolute;top:18px;right:18px;width:36px;height:36px;background:var(--g2);border:1px solid var(--b2);border-radius:7px;display:grid;place-items:center;color:var(--w2);font-size:16px;transition:background .2s,color .2s}
+.s-close:hover{color:#fff;background:var(--g1)}
+.s-res{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px;margin-top:16px;max-height:54vh;overflow-y:auto}
+.sr-c{background:rgba(255,255,255,.04);border:1px solid var(--b2);border-radius:10px;overflow:hidden;cursor:pointer;transition:background .2s,border-color .2s}
+.sr-c:hover{background:var(--g1);border-color:rgba(255,255,255,.2)}
+.sr-c img{aspect-ratio:1.2;background:#0a0a0e}
+.sr-c-b{padding:10px}
+.sr-c-n{font-family:var(--S);font-size:13px;font-weight:800;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sr-c-p{font-size:11px;color:var(--w2);margin-top:2px}
+.sr-empty{color:rgba(255,255,255,.3);font-size:14px;padding:24px;text-align:center;grid-column:1/-1}
+
+/* ════════════════════════════
+   DETAIL MODAL
+════════════════════════════ */
+.ov{position:fixed;inset:0;z-index:700;background:rgba(0,0,0,.94);backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);display:none;align-items:center;justify-content:center;padding:16px;overflow-y:auto}
+.ov.on{display:flex}
+.modal{background:rgba(5,5,7,.99);border:1px solid var(--b1);border-radius:var(--r1);width:100%;max-height:92vh;overflow-y:auto;animation:mIn .3s var(--ease);position:relative;box-shadow:0 40px 90px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.08)}
+.modal::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);z-index:1}
+@keyframes mIn{from{transform:translateY(24px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.mclose{position:sticky;top:0;float:right;margin:10px 10px 0;z-index:10;width:30px;height:30px;background:var(--g2);border:1px solid var(--b1);border-radius:6px;display:grid;place-items:center;color:var(--w2);font-size:15px;transition:color .2s,background .2s}
+.mclose:hover{color:#fff;background:var(--g1)}
+.dlyt{display:grid;grid-template-columns:1fr 1fr;clear:both}
+.dart{position:relative;min-height:380px;overflow:hidden;background:#0a0a0e}
+.dart>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dart-ov{position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.4),rgba(0,0,0,.15))}
+.dart-glow{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 28%,rgba(255,255,255,.06),transparent 55%)}
+.di{padding:32px 30px;display:flex;flex-direction:column}
+.di-cat{font-size:8px;letter-spacing:3.5px;color:var(--w3);text-transform:uppercase;font-weight:700;margin-bottom:7px}
+.di-name{font-family:var(--S);font-size:24px;font-weight:900;color:#fff;margin-bottom:4px;letter-spacing:-1px}
+.di-br{font-size:12.5px;color:var(--w2);margin-bottom:14px;font-weight:300}
+.di-price{font-family:var(--S);font-size:22px;font-weight:900;color:#fff;margin-bottom:18px}
+.di-specs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:14px}
+.dsp{background:var(--g2);border:1px solid var(--b2);border-radius:6px;padding:9px}
+.dsp-l{font-size:7.5px;letter-spacing:2px;color:rgba(255,255,255,.32);text-transform:uppercase;margin-bottom:3px;font-weight:600}
+.dsp-v{font-size:12px;font-weight:700;color:#fff}
+.di-desc{font-size:13.5px;line-height:1.7;color:var(--w2);margin-bottom:20px;flex:1;font-weight:300}
+.di-btns{display:flex;gap:7px}
+.di-add{flex:1;padding:12px;border-radius:9px;background:#fff;color:#000;font-size:10.5px;letter-spacing:2px;font-weight:800;text-transform:uppercase;transition:background .2s,box-shadow .2s;border:1px solid #fff}
+.di-add:hover{background:rgba(255,255,255,.9);box-shadow:0 0 28px rgba(255,255,255,.16)}
+.di-add:disabled{opacity:.25}
+.di-wa{padding:12px 14px;border-radius:9px;border:none;background:#22c55e;color:#fff;display:flex;align-items:center;gap:6px;font-size:9.5px;letter-spacing:2px;font-weight:800;text-transform:uppercase;transition:background .2s,transform .2s}
+.di-wa:hover{background:#16a34a;transform:scale(1.02)}
+@media(max-width:620px){.dlyt{grid-template-columns:1fr}.dart{min-height:220px;border-radius:var(--r1) var(--r1) 0 0}.di{padding:22px 18px}.di-btns{flex-direction:column}}
+
+/* ════════════════════════════
+   CART MODAL
+════════════════════════════ */
+.cart-shell{display:flex;flex-direction:column;max-height:90vh}
+.cart-hd{padding:20px 22px 16px;border-bottom:1px solid var(--b2);flex-shrink:0;position:relative}
+.cart-hd::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent)}
+.cart-hd-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;gap:8px}
+.cart-hd-title{font-family:var(--S);font-size:20px;font-weight:900;color:#fff;letter-spacing:-1px}
+.cart-hd-badge{background:var(--g2);border:1px solid var(--b2);border-radius:100px;padding:4px 10px;font-size:9px;letter-spacing:2px;color:var(--w2);font-weight:600;text-transform:uppercase;white-space:nowrap}
+.cart-steps{display:flex;align-items:center;gap:4px}
+.cs{display:flex;align-items:center;gap:5px;flex-shrink:0}
+.cs-n{width:22px;height:22px;border-radius:50%;border:1px solid var(--b2);font-size:9px;font-weight:800;display:grid;place-items:center;color:var(--w3);transition:background .25s,border-color .25s,color .25s}
+.cs-n.done{background:rgba(52,211,153,.1);border-color:rgba(52,211,153,.28);color:var(--grn)}
+.cs-n.active{background:#fff;color:#000;border-color:#fff}
+.cs-lbl{font-size:8.5px;letter-spacing:1.5px;color:var(--w3);text-transform:uppercase;font-weight:600;white-space:nowrap}
+.cs-line{flex:1;height:1px;background:var(--b2);min-width:10px}
+.cart-body{overflow-y:auto;flex:1;overscroll-behavior:contain}
+.csec{padding:16px 22px 0}
+.csec-title{font-size:9px;letter-spacing:3.5px;color:var(--w3);text-transform:uppercase;font-weight:700;margin-bottom:11px;padding-bottom:8px;border-bottom:1px solid var(--b3)}
+.ci{display:flex;gap:10px;align-items:center;padding:10px;background:var(--g2);border:1px solid var(--b2);border-radius:var(--r2);margin-bottom:7px;transition:background .2s,border-color .2s}
+.ci:hover{background:var(--g1);border-color:var(--b1)}
+.ci-th{width:54px;height:54px;flex-shrink:0;border-radius:7px;overflow:hidden;background:#0a0a0e}
+.ci-th img{background:#0a0a0e}
+.ci-inf{flex:1;min-width:0}
+.ci-name{font-family:var(--S);font-size:13px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:2px}
+.ci-price{font-size:11px;color:var(--w2);font-weight:500}
+.ci-ctrl{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.cqb{width:24px;height:24px;border:1px solid rgba(255,255,255,.1);border-radius:5px;display:grid;place-items:center;background:var(--g2);color:#fff;font-size:14px;transition:background .2s,border-color .2s}
+.cqb:hover{background:var(--g1);border-color:var(--b1)}
+.cqn{font-size:13px;min-width:14px;text-align:center;font-weight:800;color:#fff}
+.cidel{width:24px;height:24px;border:none;border-radius:5px;background:rgba(248,113,113,.1);color:var(--red);font-size:12px;transition:background .2s}
+.cidel:hover{background:rgba(248,113,113,.18)}
+.cemp-s{text-align:center;padding:42px 22px}
+.cemp-ico{font-size:40px;margin-bottom:10px;opacity:.25}
+.cemp-txt{font-size:14px;color:var(--w2);font-weight:300}
+.mf{margin-bottom:10px}
+.mf label{display:block;font-size:7.5px;letter-spacing:3px;color:var(--w3);text-transform:uppercase;font-weight:700;margin-bottom:5px}
+.mf input,.mf select{width:100%;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:7px;padding:10px 12px;color:#fff;font-size:13.5px;transition:border-color .2s,background .2s}
+.mf input:focus,.mf select:focus{border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.05)}
+.mf select option{background:var(--bg1);color:#fff}
+.mfr{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.del-t{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:12px}
+.dopt{background:var(--g2);border:1px solid var(--b2);border-radius:var(--r2);padding:12px;text-align:center;transition:background .2s,border-color .2s;cursor:pointer}
+.dopt.sel{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2)}
+.dopt-i{font-size:17px;margin-bottom:3px}
+.dopt-t{font-size:9.5px;letter-spacing:1px;color:#fff;font-weight:700;text-transform:uppercase;line-height:1.3}
+.osum{background:var(--g2);border:1px solid var(--b2);border-radius:var(--r2);padding:13px}
+.osr{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;color:var(--w2)}
+.osr.tot{font-family:var(--S);font-size:16px;color:#fff;font-weight:900;border-top:1px solid var(--b2);padding-top:9px;margin-top:6px;letter-spacing:-.5px}
+.cart-ft{padding:14px 22px 20px;border-top:1px solid var(--b2);flex-shrink:0;display:flex;flex-direction:column;gap:8px}
+.c-wa-btn{width:100%;padding:13px;border-radius:9px;border:none;background:#22c55e;color:#fff;display:flex;align-items:center;justify-content:center;gap:7px;font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase;transition:background .2s}
+.c-wa-btn:hover{background:#16a34a}
+.c-conf-btn{width:100%;padding:13px;border-radius:9px;background:#fff;color:#000;font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase;transition:background .2s,box-shadow .2s;border:1px solid #fff}
+.c-conf-btn:hover{background:rgba(255,255,255,.9);box-shadow:0 0 22px rgba(255,255,255,.14)}
+.c-sec{display:flex;align-items:center;justify-content:center;gap:6px;font-size:10px;color:var(--w3);font-weight:500}
+
+/* ═══ TOAST ═══ */
+#TOAST{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(14px);z-index:900;background:rgba(5,5,7,.97);border:1px solid var(--b1);border-radius:var(--r2);padding:10px 18px;display:flex;align-items:center;gap:8px;opacity:0;transition:opacity .25s,transform .25s;max-width:300px;box-shadow:0 12px 40px rgba(0,0,0,.55);pointer-events:none}
+#TOAST.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.tdot{width:6px;height:6px;background:#fff;border-radius:50%;flex-shrink:0}
+.tmsg{font-size:13px;color:#fff;font-weight:500}
+
+/* ═══ REVEAL ═══ */
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- LUMINOUS BG -->
+<div id="BG" aria-hidden="true"></div>
+
+<!-- LOADER -->
+<div id="LDR" aria-hidden="true">
+  <div class="ldr-ring"></div>
+  <div class="ldr-name">ISAAC STORE</div>
+  <div class="ldr-tag" data-i="fts">Boutique de Luxe Algerienne</div>
+  <div class="ldr-bar"><div class="ldr-fill"></div></div>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div id="SOV" role="dialog" aria-label="Search">
+  <button class="s-close" onclick="sClose()" aria-label="Close">✕</button>
+  <div class="sw">
+    <div class="siw">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input id="SINP" type="text" placeholder="Rechercher un produit..." oninput="doSearch(this.value)" autocomplete="off">
+    </div>
+    <div class="s-res" id="SRES"></div>
+  </div>
+</div>
+
+<!-- DRAWER -->
+<aside id="DRW" aria-label="Menu">
+  <button class="drw-x" onclick="closeDrw()" aria-label="Close menu">✕</button>
+  <a class="drw-lnk" href="#" onclick="gp('home');closeDrw()" data-i="nh">ACCUEIL</a>
+  <a class="drw-lnk" href="#" onclick="gp('pop');closeDrw()" data-i="np">POPULAIRES</a>
+  <a class="drw-lnk" href="#" onclick="gp('shop');closeDrw()" data-i="ns">CATALOGUE</a>
+  <a class="drw-lnk" href="#" onclick="gp('about');closeDrw()" data-i="na">A PROPOS</a>
+  <a class="drw-lnk" href="#" onclick="gp('con');closeDrw()" data-i="nc">CONTACT</a>
+  <div class="drw-lang">
+    <button class="drw-lb on" data-lang="fr" onclick="sL('fr')">Français</button>
+    <button class="drw-lb" data-lang="en" onclick="sL('en')">English</button>
+    <button class="drw-lb" data-lang="ar" onclick="sL('ar')">العربية</button>
+  </div>
+  <button class="drw-cart" onclick="openCart();closeDrw()">
+    <span data-i="ct_title">Votre Panier</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+  </button>
+</aside>
+
+<!-- NAVBAR -->
+<nav id="NAV" aria-label="Primary">
+  <a href="#" onclick="gp('home')" class="nlogo" aria-label="Isaac Store home">
+    <div class="nlogo-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="8.5" x2="22" y2="8.5"/></svg></div>
+    <div class="nlogo-name">ISAAC</div>
+  </a>
+  <nav class="nlinks" aria-label="Sections">
+    <a href="#" onclick="gp('home')" class="nlink on" id="NL-home" data-i="nh">ACCUEIL</a>
+    <a href="#" onclick="gp('pop')" class="nlink" id="NL-pop" data-i="np">POPULAIRES</a>
+    <a href="#" onclick="gp('shop')" class="nlink" id="NL-shop" data-i="ns">CATALOGUE</a>
+    <a href="#" onclick="gp('about')" class="nlink" id="NL-about" data-i="na">A PROPOS</a>
+    <a href="#" onclick="gp('con')" class="nlink" id="NL-con" data-i="nc">CONTACT</a>
+  </nav>
+  <div class="nright">
+    <div class="nlang-wrap" id="LWRAP">
+      <button class="nlang-btn" onclick="toggleLD()" aria-label="Language">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span id="LLBL">FR</span>
+        <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="nlang-dd" id="LDD" role="menu">
+        <button class="nldd on" id="NLDD_fr" onclick="sL('fr');closeLD()" role="menuitem"><span>Français</span><span class="nldd-code">FR</span></button>
+        <div class="nldd-sep"></div>
+        <button class="nldd" id="NLDD_en" onclick="sL('en');closeLD()" role="menuitem"><span>English</span><span class="nldd-code">EN</span></button>
+        <div class="nldd-sep"></div>
+        <button class="nldd" id="NLDD_ar" onclick="sL('ar');closeLD()" role="menuitem"><span>العربية</span><span class="nldd-code">AR</span></button>
+      </div>
+    </div>
+    <button class="nicn" onclick="sOpen()" aria-label="Search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+    </button>
+    <button class="nicn ncart" onclick="openCart()" aria-label="Cart">
+      <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      <span class="cart-ct" id="CB">0</span>
+    </button>
+    <button class="nham" onclick="openDrw()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true" style="margin-top:var(--nav);position:relative;z-index:2">
+  <div class="tick-t">
+    <div class="tick-item"><span class="tick-d"></span><span data-i="t1">PARFUMS DE LUXE</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span data-i="t2">MONTRES PREMIUM</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span data-i="t3">LUNETTES DE LUXE</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span data-i="t4">MAROQUINERIE FINE</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span>LIVRAISON 69 WILAYAS</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span>PAIEMENT A LA LIVRAISON</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span data-i="t1">PARFUMS DE LUXE</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span data-i="t2">MONTRES PREMIUM</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span data-i="t3">LUNETTES DE LUXE</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span data-i="t4">MAROQUINERIE FINE</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span>LIVRAISON 69 WILAYAS</span></div>
+    <div class="tick-item"><span class="tick-d"></span><span>PAIEMENT A LA LIVRAISON</span></div>
+  </div>
+</div>
+
+<!-- ════════ PAGE: HOME ════════ -->
+<main>
+<div class="page on" id="p-home" role="region" aria-label="Home">
+  <section class="hero">
+    <div>
+      <div class="hero-ey"><span class="hero-live"></span><span data-i="htag">BOUTIQUE PREMIUM — ALGERIE</span></div>
+      <h1 class="hero-h1">ISAAC</h1>
+      <div class="hero-h2">STORE</div>
+      <p class="hero-p" data-i="hdesc">L'elegance algerienne redefinee. Montres, lunettes, parfums et maroquinerie de luxe — selectionnes pour l'exceptionnel.</p>
+      <div class="hero-btns">
+        <a href="#" onclick="gp('pop')" class="btn btn-w"><span data-i="hb1">VOIR LES POPULAIRES</span><span>→</span></a>
+        <a href="#" onclick="gp('shop')" class="btn btn-g" data-i="hb2">CATALOGUE</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hst"><div class="hst-v">500+</div><div class="hst-l" data-i="s1">Produits</div></div>
+        <div class="hst"><div class="hst-v">69</div><div class="hst-l" data-i="s2">Wilayas</div></div>
+        <div class="hst"><div class="hst-v">★4.9</div><div class="hst-l" data-i="s3">Avis</div></div>
+        <div class="hst"><div class="hst-v">24H</div><div class="hst-l" data-i="s4">Livraison</div></div>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div class="hfloat"><div class="hf-v">TOP VENTE</div><div class="hf-s">DZD 8,000</div></div>
+      <div class="hfloat"><div class="hf-v">69 WILAYAS</div><div class="hf-s">LIVRAISON NAT.</div></div>
+      <div class="hfloat"><div class="hf-v">PAIEMENT</div><div class="hf-s">A LA LIVRAISON</div></div>
+      <div class="showcase" id="SHOW">
+        <div class="sc-shine"></div>
+        <div class="sc-img"><img id="HI" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=720&q=88" alt="Featured product" width="720" height="706"><div class="sc-img-ov"></div></div>
+        <div class="sc-body">
+          <div class="sc-cat" id="HCAT">MONTRE PREMIUM</div>
+          <div class="sc-row"><div class="sc-name" id="HNAME">Royal Chronograph</div><div class="sc-price" id="HPRICE">DZD 45,000</div></div>
+          <div class="sc-nav" id="HNAV" role="tablist"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <div class="wrap"><section class="sec">
+    <div class="sh rv">
+      <div class="sh-eye"><div class="sh-bar"></div><div class="sh-tag" data-i="ck">NOS COLLECTIONS</div></div>
+      <h2 class="sh-title" data-i="ct">Categories</h2>
+      <p class="sh-body" data-i="cd">Montres, lunettes, maroquinerie et parfums — l'art du detail.</p>
+    </div>
+    <div class="cats rv" style="transition-delay:.08s">
+      <a class="cat-c" href="#" onclick="gp('shop');setPill('montre',null);return false">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=560&q=85" alt="Montres" loading="lazy" decoding="async" width="560" height="560">
+        <div class="cat-body"><div class="cat-lbl" data-i="ccs">Collection</div><div class="cat-name" data-i="ccm">Montres</div><div class="cat-cnt" data-i="ccc2">8 modeles premium</div></div>
+        <div class="cat-arr">→</div>
+      </a>
+      <a class="cat-c" href="#" onclick="gp('shop');setPill('lunette',null);return false">
+        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=560&q=85" alt="Lunettes" loading="lazy" decoding="async" width="560" height="560">
+        <div class="cat-body"><div class="cat-lbl" data-i="ccs">Collection</div><div class="cat-name" data-i="ccl">Lunettes</div><div class="cat-cnt" data-i="ccc4">8 modeles exclusifs</div></div>
+        <div class="cat-arr">→</div>
+      </a>
+      <a class="cat-c" href="#" onclick="gp('shop');setPill('maroquinerie',null);return false">
+        <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=560&q=85" alt="Maroquinerie" loading="lazy" decoding="async" width="560" height="560">
+        <div class="cat-body"><div class="cat-lbl" data-i="ccs">Collection</div><div class="cat-name" data-i="ccq">Maroquinerie</div><div class="cat-cnt" data-i="ccc3">8 pieces fines</div></div>
+        <div class="cat-arr">→</div>
+      </a>
+      <a class="cat-c" href="#" onclick="gp('pop');return false" style="grid-column:span 3">
+        <img src="https://images.unsplash.com/photo-1541643600914-78b084683702?w=1400&q=85" alt="Parfums" loading="lazy" decoding="async" width="1400" height="466" style="object-position:center 30%">
+        <div class="cat-body"><div class="cat-lbl" data-i="ccs">Collection</div><div class="cat-name" data-i="ccw">Parfums</div><div class="cat-cnt" data-i="ccc1">8 fragrances exclusives</div></div>
+        <div class="cat-arr">→</div>
+      </a>
+    </div>
+  </section></div>
+
+  <!-- BESTSELLERS -->
+  <div class="wrap"><section class="sec" style="padding-top:0">
+    <div class="sh rv">
+      <div class="sh-eye"><div class="sh-bar"></div><div class="sh-tag" data-i="bsk">BEST SELLERS</div></div>
+      <h2 class="sh-title" data-i="bst">Produits Phares</h2>
+    </div>
+    <div class="pgrid" id="FEAT"></div>
+    <div style="text-align:center;margin-top:24px" class="rv">
+      <a href="#" onclick="gp('pop');return false" class="btn btn-g" data-i="bsa">VOIR TOUS LES POPULAIRES →</a>
+    </div>
+  </section></div>
+
+  <!-- WHY US -->
+  <div class="wrap"><section class="sec" style="padding-top:0">
+    <div class="sh rv">
+      <div class="sh-eye"><div class="sh-bar"></div><div class="sh-tag" data-i="wk">POURQUOI NOUS</div></div>
+      <h2 class="sh-title" data-i="wt">Notre Engagement</h2>
+    </div>
+    <div class="why-g rv" style="transition-delay:.1s;display:grid;grid-template-columns:repeat(4,1fr);gap:10px">
+      <div class="cat-c" style="aspect-ratio:1.2;cursor:default;border:1px solid var(--b1);background:var(--g2);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:18px;box-shadow:none">
+        <div style="font-size:24px;margin-bottom:10px">🚚</div>
+        <div style="font-size:11px;letter-spacing:1.5px;color:#fff;font-weight:700;margin-bottom:4px;text-transform:uppercase" data-i="w1t">LIVRAISON 24-48H</div>
+        <div style="font-size:12.5px;color:var(--w2);line-height:1.5;font-weight:300" data-i="w1d">Partout en Algerie, 69 wilayas.</div>
+      </div>
+      <div class="cat-c" style="aspect-ratio:1.2;cursor:default;border:1px solid var(--b1);background:var(--g2);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:18px;box-shadow:none">
+        <div style="font-size:24px;margin-bottom:10px">✦</div>
+        <div style="font-size:11px;letter-spacing:1.5px;color:#fff;font-weight:700;margin-bottom:4px;text-transform:uppercase" data-i="w2t">QUALITE CERTIFIEE</div>
+        <div style="font-size:12.5px;color:var(--w2);line-height:1.5;font-weight:300" data-i="w2d">Chaque article verifie avant envoi.</div>
+      </div>
+      <div class="cat-c" style="aspect-ratio:1.2;cursor:default;border:1px solid var(--b1);background:var(--g2);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:18px;box-shadow:none">
+        <div style="font-size:24px;margin-bottom:10px">💳</div>
+        <div style="font-size:11px;letter-spacing:1.5px;color:#fff;font-weight:700;margin-bottom:4px;text-transform:uppercase" data-i="w3t">PAIEMENT LIVRAISON</div>
+        <div style="font-size:12.5px;color:var(--w2);line-height:1.5;font-weight:300" data-i="w3d">Payez uniquement a la reception.</div>
+      </div>
+      <div class="cat-c" style="aspect-ratio:1.2;cursor:default;border:1px solid var(--b1);background:var(--g2);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:18px;box-shadow:none">
+        <div style="font-size:24px;margin-bottom:10px">🎧</div>
+        <div style="font-size:11px;letter-spacing:1.5px;color:#fff;font-weight:700;margin-bottom:4px;text-transform:uppercase" data-i="w4t">SUPPORT 7J/7</div>
+        <div style="font-size:12.5px;color:var(--w2);line-height:1.5;font-weight:300" data-i="w4d">Notre equipe toujours disponible.</div>
+      </div>
+    </div>
+  </section></div>
+
+  <!-- TESTIMONIALS -->
+  <div class="wrap"><section class="sec" style="padding-top:0">
+    <div class="sh rv">
+      <div class="sh-eye"><div class="sh-bar"></div><div class="sh-tag" data-i="tsk">AVIS CLIENTS</div></div>
+      <h2 class="sh-title" data-i="tst">Ils nous font confiance</h2>
+    </div>
+    <div class="rv" style="transition-delay:.1s;display:grid;grid-template-columns:repeat(3,1fr);gap:12px" id="TG"></div>
+  </section></div>
+</div>
+
+<!-- ════════ PAGE: POPULAIRES ════════ -->
+<div class="page" id="p-pop" role="region" aria-label="Populaires">
+  <div class="wrap">
+    <div class="pop-hero rv">
+      <div class="pop-live-badge"><span class="pop-live-d"></span><span data-i="plb">TOP VENTES</span></div>
+      <h2 class="sh-title" style="margin-bottom:10px" data-i="plt">Les Best-Sellers</h2>
+      <p class="sh-body" data-i="pld">Nos produits les plus demandes — montres, lunettes et accessoires.</p>
+    </div>
+    <div class="pgrid" id="PGRID"></div>
+  </div>
+</div>
+
+<!-- ════════ PAGE: CATALOGUE ════════ -->
+<div class="page" id="p-shop" role="region" aria-label="Catalogue">
+  <div class="wrap"><section class="sec">
+    <div class="sh rv">
+      <div class="sh-eye"><div class="sh-bar"></div><div class="sh-tag" data-i="shk">CATALOGUE</div></div>
+      <h2 class="sh-title" data-i="sht">Tous les Produits</h2>
+    </div>
+    <div class="frow rv" style="transition-delay:.08s">
+      <div class="fpills" id="FPS">
+        <button class="fp on" onclick="setPill('all',this)" data-i="fa">TOUS</button>
+        <button class="fp" onclick="setPill('montre',this)" data-i="fm">MONTRES</button>
+        <button class="fp" onclick="setPill('lunette',this)" data-i="fl">LUNETTES</button>
+        <button class="fp" onclick="setPill('maroquinerie',this)" data-i="fq">MAROQUINERIE</button>
+        <button class="fp" onclick="setPill('parfum',this)" data-i="fw">PARFUMS</button>
+      </div>
+      <div class="sor"><span data-i="sb">TRIER:</span>
+        <select class="ssel" onchange="setSort(this.value)">
+          <option value="d" data-i="sd">Par defaut</option>
+          <option value="a" data-i="sa">Prix croissant</option>
+          <option value="z" data-i="sz">Prix decroissant</option>
+        </select>
+      </div>
+    </div>
+    <div class="pgrid" id="SGRID"></div>
+  </section></div>
+</div>
+
+<!-- ════════ PAGE: A PROPOS ════════ -->
+<div class="page" id="p-about" role="region" aria-label="A propos">
+  <div class="wrap"><section class="sec">
+    <div class="about-g">
+      <div class="af-wrap" style="position:relative">
+        <div class="af-frame">
+          <div class="af-photo"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=560&q=85" alt="" loading="lazy" decoding="async" width="560" height="622"></div>
+          <div class="af-ov"></div>
+          <div class="af-cors"><div class="afc tl"></div><div class="afc tr"></div><div class="afc bl"></div><div class="afc br"></div></div>
+          <div class="af-inner">
+            <div class="af-logo">ISAAC STORE</div>
+            <div class="af-since" data-i="asn">ALGERIE — DEPUIS 2022</div>
+            <div class="af-mini">
+              <div class="afm"><div class="afm-v">500+</div><div class="afm-l" data-i="s1">Produits</div></div>
+              <div class="afm"><div class="afm-v">2K+</div><div class="afm-l" data-i="abc">Clients</div></div>
+              <div class="afm"><div class="afm-v">69</div><div class="afm-l" data-i="s2">Wilayas</div></div>
+              <div class="afm"><div class="afm-v">4.9</div><div class="afm-l" data-i="s3">Avis</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="af-badge"><div class="afb-v">2K+</div><div class="afb-l" data-i="abc">CLIENTS SATISFAITS</div></div>
+      </div>
+      <div>
+        <div class="sh-eye"><div class="sh-bar"></div><div class="sh-tag" data-i="ak">A PROPOS</div></div>
+        <h2 class="sh-title" style="margin-bottom:16px" data-i="at">Isaac Store<br>L'Excellence</h2>
+        <div class="about-txt">
+          <p data-i="ap1">Isaac Store est la reference algerienne en matiere de luxe accessible. Montres, lunettes, maroquinerie et parfums de haute qualite, livres dans 69 wilayas.</p>
+          <p data-i="ap2">Chaque piece selectionnee avec soin pour son excellence. Livraison 24-48h, paiement a la livraison.</p>
+        </div>
+        <div class="af-feats">
+          <div class="af-feat"><div class="af-feat-ico">🚚</div><div class="af-feat-t" data-i="f1t">LIVRAISON 24-48H</div><div class="af-feat-d" data-i="f1d">69 wilayas couvertes</div></div>
+          <div class="af-feat"><div class="af-feat-ico">✦</div><div class="af-feat-t" data-i="f2t">QUALITE CERTIFIEE</div><div class="af-feat-d" data-i="f2d">Chaque article verifie</div></div>
+          <div class="af-feat"><div class="af-feat-ico">💳</div><div class="af-feat-t" data-i="f3t">PAIEMENT LIVRAISON</div><div class="af-feat-d" data-i="f3d">Payez a la reception</div></div>
+          <div class="af-feat"><div class="af-feat-ico">🎧</div><div class="af-feat-t" data-i="f4t">SUPPORT 7J/7</div><div class="af-feat-d" data-i="f4d">Toujours disponible</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="stats-r rv" style="transition-delay:.15s">
+      <div class="stb"><div class="stb-v">500+</div><div class="stb-l" data-i="s1">Produits</div></div>
+      <div class="stb"><div class="stb-v">2K+</div><div class="stb-l" data-i="abc">Clients</div></div>
+      <div class="stb"><div class="stb-v">69</div><div class="stb-l" data-i="s2">Wilayas</div></div>
+      <div class="stb"><div class="stb-v">★4.9</div><div class="stb-l" data-i="s3">Avis Moyen</div></div>
+    </div>
+  </section></div>
+</div>
+
+<!-- ════════ PAGE: CONTACT ════════ -->
+<div class="page" id="p-con" role="region" aria-label="Contact">
+  <div class="wrap"><section class="sec">
+    <div class="cong">
+      <div>
+        <div class="sh-eye"><div class="sh-bar"></div><div class="sh-tag" data-i="ck2">CONTACTEZ-NOUS</div></div>
+        <h2 class="con-h1" data-i="ct2">Prenez contact<br>avec Isaac Store</h2>
+        <p class="con-sub" data-i="cs2">Nous repondons rapidement via WhatsApp ou Instagram.</p>
+        <div class="con-cards">
+          <a class="cc-card" href="tel:0660326134"><div class="cc-lbl">📞 <span data-i="cph">TELEPHONE</span></div><div class="cc-val">0660 326 134</div></a>
+          <a class="cc-card" href="https://wa.me/213660326134" target="_blank" rel="noopener"><div class="cc-lbl">💬 WHATSAPP</div><div class="cc-val">+213 660 326 134</div></a>
+          <a class="cc-card" href="https://instagram.com/isaac._store" target="_blank" rel="noopener"><div class="cc-lbl">📸 INSTAGRAM</div><div class="cc-val">@isaac._store</div></a>
+          <a class="cc-card" href="https://tiktok.com/@isaac._store" target="_blank" rel="noopener"><div class="cc-lbl">🎵 TIKTOK</div><div class="cc-val">@isaac._store</div></a>
+          <div class="cc-card" style="grid-column:1/-1;cursor:default"><div class="cc-lbl">📍 <span data-i="clo">LOCALISATION</span></div><div class="cc-val">Alger, Algerie — 69 wilayas</div></div>
+        </div>
+        <div class="soc-r">
+          <a class="soc-btn soc-wa" href="https://wa.me/213660326134" target="_blank" rel="noopener">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.42A9.96 9.96 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+            WHATSAPP
+          </a>
+          <a class="soc-btn soc-ig" href="https://instagram.com/isaac._store" target="_blank" rel="noopener">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            INSTAGRAM
+          </a>
+        </div>
+      </div>
+      <div class="cform">
+        <div class="cform-title" data-i="cft">Envoyer un message</div>
+        <div class="fgr">
+          <div class="fg"><label data-i="cfn">NOM COMPLET</label><input id="cfN" data-ip="cfnp" autocomplete="name"></div>
+          <div class="fg"><label>TELEPHONE</label><input id="cfP" placeholder="05XX XXX XXX" autocomplete="tel" inputmode="tel"></div>
+        </div>
+        <div class="fg"><label data-i="cfs">SUJET</label><input id="cfS" data-ip="cfsp"></div>
+        <div class="fg"><label data-i="cfm">MESSAGE</label><textarea id="cfM" data-ip="cfmp"></textarea></div>
+        <button class="btn btn-w" style="width:100%;justify-content:center" onclick="sendCon()" data-i="cfse">ENVOYER →</button>
+      </div>
+    </div>
+  </section></div>
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="ft-in">
+      <div><div class="ft-logo">ISAAC STORE</div><div class="ft-sub" data-i="fts">Boutique de Luxe Algerienne</div></div>
+      <nav class="ft-links" aria-label="Footer">
+        <a href="#" onclick="gp('home');return false" data-i="nh">Accueil</a>
+        <a href="#" onclick="gp('pop');return false" data-i="np">Populaires</a>
+        <a href="#" onclick="gp('shop');return false" data-i="ns">Catalogue</a>
+        <a href="#" onclick="gp('about');return false" data-i="na">A Propos</a>
+        <a href="#" onclick="gp('con');return false" data-i="nc">Contact</a>
+      </nav>
+      <div class="ft-copy">© 2026 ISAAC STORE</div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOAT BUTTONS -->
+<div class="flt-g" aria-label="Social shortcuts">
+  <a class="flt-b flt-wa" href="https://wa.me/213660326134" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.42A9.96 9.96 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg></a>
+  <a class="flt-b flt-ig" href="https://instagram.com/isaac._store" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+  <a class="flt-b flt-tt" href="https://tiktok.com/@isaac._store" target="_blank" rel="noopener" aria-label="TikTok"><svg width="17" height="17" viewBox="0 0 24 24" fill="white"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.25 8.25 0 0 0 4.85 1.55V6.78a4.85 4.85 0 0 1-1.08-.09z"/></svg></a>
+</div>
+
+<!-- DETAIL MODAL -->
+<div class="ov" id="D_OV" role="dialog" aria-label="Product detail" onclick="if(event.target===this)closeOv('D_OV')">
+  <div class="modal" style="max-width:820px"><button class="mclose" onclick="closeOv('D_OV')" aria-label="Close">✕</button><div id="D_C"></div></div>
+</div>
+
+<!-- CART MODAL -->
+<div class="ov" id="C_OV" role="dialog" aria-label="Cart" onclick="if(event.target===this)closeOv('C_OV')">
+  <div class="modal" style="max-width:490px"><button class="mclose" onclick="closeOv('C_OV')" aria-label="Close">✕</button><div id="C_C"></div></div>
+</div>
+
+<!-- TOAST -->
+<div id="TOAST" role="status" aria-live="polite"><div class="tdot"></div><div class="tmsg" id="TMSG"></div></div>
+
+<script>
+"use strict";
+/* ═══ TRANSLATIONS ═══ */
+const TR={
+fr:{fts:'Boutique de Luxe Algerienne',nh:'ACCUEIL',np:'POPULAIRES',ns:'CATALOGUE',na:'A PROPOS',nc:'CONTACT',
+htag:'BOUTIQUE PREMIUM — ALGERIE',hdesc:"L'elegance algerienne redefinee. Montres, lunettes, parfums et maroquinerie de luxe.",
+hb1:'VOIR LES POPULAIRES',hb2:'CATALOGUE',s1:'Produits',s2:'Wilayas',s3:'Avis',s4:'Livraison',
+t1:'PARFUMS DE LUXE',t2:'MONTRES PREMIUM',t3:'LUNETTES DE LUXE',t4:'MAROQUINERIE FINE',
+ck:'NOS COLLECTIONS',ct:'Categories',ccs:'Collection',cd:"Montres, lunettes, maroquinerie et parfums — l'art du detail.",
+ccw:'Parfums',ccc1:'8 fragrances',ccm:'Montres',ccc2:'8 modeles',ccl:'Lunettes',ccc4:'8 modeles',ccq:'Maroquinerie',ccc3:'8 pieces',
+bsk:'BEST SELLERS',bst:'Produits Phares',bsa:'VOIR TOUS LES POPULAIRES →',
+wk:'POURQUOI NOUS',wt:'Notre Engagement',w1t:'LIVRAISON 24-48H',w1d:'Partout en Algerie, 69 wilayas.',w2t:'QUALITE CERTIFIEE',w2d:'Chaque article verifie avant envoi.',w3t:'PAIEMENT LIVRAISON',w3d:'Payez uniquement a la reception.',w4t:'SUPPORT 7J/7',w4d:'Notre equipe toujours disponible.',
+tsk:'AVIS CLIENTS',tst:'Ils nous font confiance',
+plb:'TOP VENTES',plt:'Les Best-Sellers',pld:'Nos produits les plus demandes.',
+shk:'CATALOGUE',sht:'Tous les Produits',fa:'TOUS',fm:'MONTRES',fl:'LUNETTES',fq:'MAROQUINERIE',fw:'PARFUMS',sb:'TRIER:',sd:'Par defaut',sa:'Prix croissant',sz:'Prix decroissant',
+ak:'A PROPOS',at:"Isaac Store\nL'Excellence",asn:'ALGERIE — DEPUIS 2022',
+ap1:"Isaac Store est la reference algerienne. Montres, lunettes, maroquinerie et parfums, livres dans 69 wilayas.",
+ap2:"Chaque piece selectionnee avec soin. Livraison 24-48h, paiement a la livraison.",
+abc:'Clients Satisfaits',f1t:'LIVRAISON 24-48H',f1d:'69 wilayas',f2t:'QUALITE CERTIFIEE',f2d:'Chaque article verifie',f3t:'PAIEMENT LIVRAISON',f3d:'Payez a la reception',f4t:'SUPPORT 7J/7',f4d:'Toujours disponible',
+ck2:'CONTACTEZ-NOUS',ct2:"Prenez contact\navec Isaac Store",cs2:'Nous repondons rapidement.',
+cph:'TELEPHONE',clo:'LOCALISATION',cft:'Envoyer un message',cfn:'NOM COMPLET',cfnp:'Votre nom',cfs:'SUJET',cfsp:'Objet',cfm:'MESSAGE',cfmp:'Votre message...',cfse:'ENVOYER →',
+pin:'EN STOCK',pout:'EPUISE',pnw:'NOUVEAU',psee:'VOIR',padd:'AJOUTER',
+ct_title:'Votre Commande',ct_items:'Articles',ct_info:'Livraison',ct_conf:'Confirmation',ct_empty:'Votre panier est vide',
+ct_count:'article(s)',cfmn:'NOM',cfmph:'TELEPHONE',cfmw:'WILAYA',cfmad:'ADRESSE',
+d_home:'Domicile',d_off:'Bureau',o_sub:'Sous-total',o_del:'Livraison',o_tot:'Total',
+b_wa:'COMMANDER VIA WHATSAPP',b_conf:'CONFIRMER LA COMMANDE',
+t_add:'ajoute au panier',t_conf:'Commande confirmee! Merci.',t_fill:'Remplissez les champs',
+d_add:'AJOUTER AU PANIER',d_wa:'WHATSAPP',t_sent:'Message envoye!',
+phn:'Votre nom complet',php:'05XX XXX XXX',pha:'Votre adresse'},
+en:{fts:'Algerian Luxury Boutique',nh:'HOME',np:'POPULARS',ns:'CATALOGUE',na:'ABOUT',nc:'CONTACT',
+htag:'PREMIUM BOUTIQUE — ALGERIA',hdesc:'Algerian elegance redefined. Watches, eyewear, perfumes and leather goods.',
+hb1:'SEE POPULARS',hb2:'CATALOGUE',s1:'Products',s2:'Wilayas',s3:'Reviews',s4:'Delivery',
+t1:'LUXURY PERFUMES',t2:'PREMIUM WATCHES',t3:'LUXURY EYEWEAR',t4:'FINE LEATHER',
+ck:'OUR COLLECTIONS',ct:'Categories',ccs:'Collection',cd:'Watches, eyewear, leather goods and perfumes.',
+ccw:'Perfumes',ccc1:'8 fragrances',ccm:'Watches',ccc2:'8 models',ccl:'Eyewear',ccc4:'8 models',ccq:'Leather',ccc3:'8 pieces',
+bsk:'BEST SELLERS',bst:'Top Products',bsa:'VIEW ALL POPULARS →',
+wk:'WHY US',wt:'Our Commitment',w1t:'24-48H DELIVERY',w1d:'Anywhere in Algeria, 69 wilayas.',w2t:'CERTIFIED QUALITY',w2d:'Each item inspected.',w3t:'PAY ON DELIVERY',w3d:'Pay upon receipt.',w4t:'7-DAY SUPPORT',w4d:'Always available.',
+tsk:'CLIENT REVIEWS',tst:'They trust us',
+plb:'TOP SELLERS',plt:'Best-Sellers',pld:'Our most requested products.',
+shk:'CATALOGUE',sht:'All Products',fa:'ALL',fm:'WATCHES',fl:'EYEWEAR',fq:'LEATHER',fw:'PERFUMES',sb:'SORT:',sd:'Default',sa:'Price: Low',sz:'Price: High',
+ak:'ABOUT',at:"Isaac Store\nExcellence",asn:'ALGERIA — SINCE 2022',
+ap1:"Isaac Store is Algeria's luxury reference. Watches, eyewear, leather goods and perfumes delivered to 69 wilayas.",
+ap2:'Each piece carefully selected. 24-48h delivery, payment on receipt.',
+abc:'Happy Clients',f1t:'24-48H DELIVERY',f1d:'69 wilayas',f2t:'CERTIFIED QUALITY',f2d:'Each item inspected',f3t:'PAY ON DELIVERY',f3d:'Pay upon receipt',f4t:'7-DAY SUPPORT',f4d:'Always available',
+ck2:'CONTACT US',ct2:"Get in touch\nwith Isaac Store",cs2:'We respond quickly.',
+cph:'PHONE',clo:'LOCATION',cft:'Send a message',cfn:'FULL NAME',cfnp:'Your name',cfs:'SUBJECT',cfsp:'Subject',cfm:'MESSAGE',cfmp:'Your message...',cfse:'SEND →',
+pin:'IN STOCK',pout:'SOLD OUT',pnw:'NEW',psee:'VIEW',padd:'ADD',
+ct_title:'Your Order',ct_items:'Items',ct_info:'Delivery',ct_conf:'Confirm',ct_empty:'Your cart is empty',
+ct_count:'item(s)',cfmn:'NAME',cfmph:'PHONE',cfmw:'WILAYA',cfmad:'ADDRESS',
+d_home:'Home Delivery',d_off:'Office Pickup',o_sub:'Subtotal',o_del:'Delivery',o_tot:'Total',
+b_wa:'ORDER VIA WHATSAPP',b_conf:'CONFIRM ORDER',
+t_add:'added to cart',t_conf:'Order confirmed! Thank you.',t_fill:'Fill the fields',
+d_add:'ADD TO CART',d_wa:'WHATSAPP',t_sent:'Message sent!',
+phn:'Your full name',php:'05XX XXX XXX',pha:'Your address'},
+ar:{fts:'متجر الفخامة الجزائري',nh:'الرئيسية',np:'الأكثر مبيعاً',ns:'الكتالوج',na:'من نحن',nc:'اتصل بنا',
+htag:'متجر فاخر — الجزائر',hdesc:'أناقة جزائرية. ساعات، نظارات، عطور وجلديات فاخرة.',
+hb1:'الأكثر مبيعاً',hb2:'الكتالوج',s1:'منتج',s2:'ولاية',s3:'تقييم',s4:'توصيل',
+t1:'عطور فاخرة',t2:'ساعات بريميوم',t3:'نظارات فاخرة',t4:'جلديات راقية',
+ck:'مجموعاتنا',ct:'الفئات',ccs:'مجموعة',cd:'ساعات، نظارات، جلديات وعطور.',
+ccw:'العطور',ccc1:'8 عطور',ccm:'الساعات',ccc2:'8 طرازات',ccl:'النظارات',ccc4:'8 طرازات',ccq:'الجلديات',ccc3:'8 قطع',
+bsk:'الأكثر مبيعاً',bst:'أبرز المنتجات',bsa:'عرض الكل →',
+wk:'لماذا نحن',wt:'التزامنا',w1t:'توصيل 24-48 ساعة',w1d:'في كل الجزائر.',w2t:'جودة معتمدة',w2d:'كل قطعة تُفحص.',w3t:'الدفع عند الاستلام',w3d:'ادفع عند الاستلام.',w4t:'دعم 7 أيام',w4d:'متاح دائماً.',
+tsk:'آراء العملاء',tst:'يثقون بنا',
+plb:'الأكثر مبيعاً',plt:'الأكثر طلباً',pld:'منتجاتنا الأكثر طلباً.',
+shk:'الكتالوج',sht:'جميع المنتجات',fa:'الكل',fm:'الساعات',fl:'النظارات',fq:'الجلديات',fw:'العطور',sb:'ترتيب:',sd:'افتراضي',sa:'السعر تصاعدي',sz:'السعر تنازلي',
+ak:'من نحن',at:"Isaac Store\nالتميز",asn:'الجزائر — منذ 2022',
+ap1:'آيزاك ستور هو المرجع الجزائري للفخامة. ساعات، نظارات، جلديات وعطور.',
+ap2:'كل قطعة مختارة بعناية. توصيل 24-48 ساعة، دفع عند الاستلام.',
+abc:'عميل سعيد',f1t:'توصيل 24-48 ساعة',f1d:'69 ولاية',f2t:'جودة معتمدة',f2d:'كل قطعة تُفحص',f3t:'الدفع عند الاستلام',f3d:'عند الاستلام',f4t:'دعم 7 أيام',f4d:'متاح دائماً',
+ck2:'تواصل معنا',ct2:"تواصل مع\nآيزاك ستور",cs2:'نرد بسرعة.',
+cph:'الهاتف',clo:'الموقع',cft:'أرسل رسالة',cfn:'الاسم الكامل',cfnp:'اسمك',cfs:'الموضوع',cfsp:'الموضوع',cfm:'الرسالة',cfmp:'رسالتك...',cfse:'إرسال ←',
+pin:'متوفر',pout:'نفد',pnw:'جديد',psee:'عرض',padd:'أضف',
+ct_title:'طلبك',ct_items:'المنتجات',ct_info:'التوصيل',ct_conf:'التأكيد',ct_empty:'سلتك فارغة',
+ct_count:'منتج',cfmn:'الاسم',cfmph:'الهاتف',cfmw:'الولاية',cfmad:'العنوان',
+d_home:'توصيل للمنزل',d_off:'استلام من المكتب',o_sub:'المجموع',o_del:'التوصيل',o_tot:'الإجمالي',
+b_wa:'الطلب عبر واتساب',b_conf:'تأكيد الطلب',
+t_add:'أضيف للسلة',t_conf:'تم التأكيد! شكراً.',t_fill:'املأ الحقول',
+d_add:'أضف للسلة',d_wa:'واتساب',t_sent:'تم الإرسال!',
+phn:'اسمك الكامل',php:'05XX XXX XXX',pha:'عنوانك'}};
+
+let L='fr';
+const T=k=>(TR[L]?.[k]!==undefined?TR[L][k]:TR.fr[k])??k;
+
+/* ── LANGUAGE ── */
+const LWRAP=document.getElementById('LWRAP');
+function toggleLD(){LWRAP.classList.toggle('open')}
+function closeLD(){LWRAP.classList.remove('open')}
+document.addEventListener('click',e=>{if(LWRAP&&!LWRAP.contains(e.target))closeLD()},{passive:true});
+function applyL(){
+  const ar=L==='ar';
+  document.documentElement.lang=L;
+  document.documentElement.dir=ar?'rtl':'ltr';
+  document.querySelectorAll('[data-i]').forEach(el=>{const v=T(el.dataset.i);if(v!==undefined)el.innerHTML=v.replace(/\n/g,'<br>')});
+  document.querySelectorAll('[data-ip]').forEach(el=>{const v=T(el.dataset.ip);if(v)el.placeholder=v});
+  const lbl={fr:'FR',en:'EN',ar:'ع'};
+  const lb=document.getElementById('LLBL');if(lb)lb.textContent=lbl[L]||L.toUpperCase();
+  ['fr','en','ar'].forEach(l=>document.getElementById('NLDD_'+l)?.classList.toggle('on',l===L));
+  document.querySelectorAll('.drw-lb').forEach(b=>b.classList.toggle('on',b.dataset.lang===L));
+  renderAll();
+  if(document.getElementById('C_OV').classList.contains('on'))renderCart();
+}
+function sL(l){L=l;applyL();closeLD()}
+
+/* ── 69 WILAYAS ── */
+const W=['Adrar','Chlef','Laghouat','Oum El Bouaghi','Batna','Bejaia','Biskra','Bechar','Blida','Bouira','Tamanrasset','Tebessa','Tlemcen','Tiaret','Tizi Ouzou','Alger','Djelfa','Jijel','Setif','Saida','Skikda','Sidi Bel Abbes','Annaba','Guelma','Constantine','Medea','Mostaganem','M\'Sila','Mascara','Ouargla','Oran','El Bayadh','Illizi','Bordj Bou Arreridj','Boumerdes','El Tarf','Tindouf','Tissemsilt','El Oued','Khenchela','Souk Ahras','Tipaza','Mila','Ain Defla','Naama','Ain Temouchent','Ghardaia','Relizane','Timimoun','Bordj Badji Mokhtar','Ouled Djellal','Beni Abbes','In Salah','In Guezzam','Touggourt','Djanet','El M\'Ghair','El Menia','Ain Beida','Ouargla Sud','Djelfa Sud','Tiaret Sud','Laghouat Sud','Mascara Est','Ghardaia Nord','Tindouf Nord','Tamanrasset Sud','El Bayadh Sud'];
+
+/* ── PRODUCTS ── */
+const PD=[
+{id:1,cat:'montre',n:'Royal Chronograph',br:'MONTRE · SWISS',star:true,isNew:true,img:'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=85',desc:{fr:'Replique suisse. Acier 316L, lunette saphir, etancheite 50m. Mecanisme automatique.',en:'Swiss replica. 316L steel, sapphire bezel, 50m WR. Automatic movement.',ar:'نسخة سويسرية. فولاذ 316L، مقاومة ماء.'},sp:{fr:{a:'316L ACIER',b:'AUTO',c:'50M WR',d:'42MM'},en:{a:'316L STEEL',b:'AUTO',c:'50M WR',d:'42MM'},ar:{a:'فولاذ',b:'أوتو',c:'50م',d:'42مم'}},price:45000,s:true},
+{id:2,cat:'montre',n:'Submariner Pro',br:'MONTRE · DIVER',star:true,img:'https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=600&q=85',desc:{fr:'Plongeur legendaire. Ceramique noire 44mm, 300m de profondeur.',en:'Legendary diver. Black ceramic 44mm, 300m depth.',ar:'غواص أسطوري. سيراميك أسود 44مم، 300م.'},sp:{fr:{a:'CERAMIQUE',b:'300M WR',c:'44MM',d:'DIVER'},en:{a:'CERAMIC',b:'300M WR',c:'44MM',d:'DIVER'},ar:{a:'سيراميك',b:'300م',c:'44مم',d:'غواص'}},price:52000,s:true},
+{id:3,cat:'montre',n:'Rose Gold Edition',br:'MONTRE · LIMITEE',star:true,isNew:true,img:'https://images.unsplash.com/photo-1622434641406-a158123450f9?w=600&q=85',desc:{fr:'Edition limitee or rose 18k. Diamants sur lunette, bracelet alligator.',en:'Limited edition 18k rose gold. Diamond bezel, alligator strap.',ar:'ذهب وردي 18 قيراط. حافة ألماس، حزام تمساح.'},sp:{fr:{a:'OR ROSE 18K',b:'DIAMANTS',c:'40MM',d:'LIMITE'},en:{a:'18K ROSE',b:'DIAMONDS',c:'40MM',d:'LIMITED'},ar:{a:'ذهب وردي',b:'ألماس',c:'40مم',d:'محدود'}},price:75000,s:true},
+{id:4,cat:'montre',n:'Phantom All-Black',br:'MONTRE · STEALTH',img:'https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=600&q=85',desc:{fr:'All-black DLC. Cadran squelette, bracelet carbone, tenebreux.',en:'All-black DLC. Skeleton dial, carbon bracelet.',ar:'أسود كامل DLC. قرص هيكلي، كربون.'},sp:{fr:{a:'DLC',b:'SQUELETTE',c:'44MM',d:'CARBONE'},en:{a:'DLC',b:'SKELETON',c:'44MM',d:'CARBON'},ar:{a:'DLC',b:'هيكلي',c:'44مم',d:'كربون'}},price:62000,s:true},
+{id:5,cat:'montre',n:'Speedmaster Heritage',br:'MONTRE · CHRONO',img:'https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=600&q=85',desc:{fr:'Icone legendaire. Hesalite, chronographe, heritage spatial.',en:'Legendary icon. Hesalite, chronograph.',ar:'أيقونة. هيساليت، كرونوغراف.'},sp:{fr:{a:'HESALITE',b:'CHRONO',c:'42MM',d:'HERITAGE'},en:{a:'HESALITE',b:'CHRONO',c:'42MM',d:'HERITAGE'},ar:{a:'هيساليت',b:'كرونو',c:'42مم',d:'كلاسيك'}},price:38000,s:true},
+{id:6,cat:'montre',n:'Explorer GMT Black',br:'MONTRE · AVENTURE',img:'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=600&q=85',desc:{fr:'GMT 24h deux fuseaux. Ceramique noire mat, parfait pour le voyageur.',en:'GMT 24h dual timezone. Matte black ceramic.',ar:'GMT 24h. سيراميك أسود مطفي.'},sp:{fr:{a:'GMT 24H',b:'CERAMIQUE',c:'42MM',d:'EXPLORER'},en:{a:'GMT 24H',b:'CERAMIC',c:'42MM',d:'EXPLORER'},ar:{a:'GMT',b:'سيراميك',c:'42مم',d:'إكسبلورر'}},price:55000,s:false},
+{id:7,cat:'montre',n:'Aqua Terra Blue',br:'MONTRE · SPORT LUXE',img:'https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600&q=85',desc:{fr:'Cadran bleu lagon, 38mm, 150m, fond transparent saphir.',en:'Blue lagoon dial, 38mm, 150m, sapphire transparent back.',ar:'قرص أزرق، 38مم، 150م، ظهر شفاف.'},sp:{fr:{a:'ACIER',b:'150M WR',c:'38MM',d:'FOND VIS.'},en:{a:'STEEL',b:'150M',c:'38MM',d:'SEE-THRU'},ar:{a:'فولاذ',b:'150م',c:'38مم',d:'شفاف'}},price:42000,s:true},
+{id:8,cat:'montre',n:'Datejust Prestige',br:'MONTRE · ELEGANCE',img:'https://images.unsplash.com/photo-1569397288884-4d43d6738fbd?w=600&q=85',desc:{fr:'Elegance classique intemporelle. Cadran champagne, bracelet jubilee.',en:'Timeless classic elegance. Champagne dial, jubilee bracelet.',ar:'أناقة كلاسيكية خالدة. قرص شامبانيا.'},sp:{fr:{a:'JUBILEE',b:'CYCLOPE 2.5X',c:'41MM',d:'DATE'},en:{a:'JUBILEE',b:'CYCLOPE',c:'41MM',d:'DATE'},ar:{a:'يوبيل',b:'2.5x',c:'41مم',d:'تاريخ'}},price:48000,s:false},
+{id:9,cat:'lunette',n:'Aviator Gold Pro',br:'LUNETTES · AVIATION',star:true,isNew:true,img:'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=85',desc:{fr:'Monture titanium ultra-legere. Verres polarises UV400, style aviateur premium.',en:'Ultra-light titanium frame. UV400 polarized lenses, premium aviator style.',ar:'إطار تيتانيوم فائق الخفة. عدسات مستقطبة UV400.'},sp:{fr:{a:'TITANIUM',b:'POLARISE',c:'UV400',d:'AVIATEUR'},en:{a:'TITANIUM',b:'POLARIZED',c:'UV400',d:'AVIATOR'},ar:{a:'تيتانيوم',b:'مستقطب',c:'UV400',d:'أفياتور'}},price:12000,s:true},
+{id:10,cat:'lunette',n:'Square Noir Premium',br:'LUNETTES · FASHION',star:true,img:'https://images.unsplash.com/photo-1511499767150-a4d1437c9ef4?w=600&q=85',desc:{fr:'Carres noirs mat luxueux. Acetate haute qualite, look editorialiste.',en:'Luxurious matte black square frames. High quality acetate, editorial look.',ar:'إطار مربع أسود مطفي فاخر. أسيتات عالي الجودة.'},sp:{fr:{a:'ACETATE',b:'MAT NOIR',c:'UV400',d:'CARRE'},en:{a:'ACETATE',b:'MATTE BLACK',c:'UV400',d:'SQUARE'},ar:{a:'أسيتات',b:'أسود مطفي',c:'UV400',d:'مربع'}},price:8500,s:true},
+{id:11,cat:'lunette',n:'Round Vintage Or',br:'LUNETTES · VINTAGE',img:'https://images.unsplash.com/photo-1508296695146-257a814070b4?w=600&q=85',desc:{fr:'Rondes retro en or rose. Metal premium, verre ambre vintage.',en:'Retro rounds in rose gold. Premium metal, vintage amber lens.',ar:'دائري ذهبي رديء. معدن بريميوم، عدسة عنبر خمر.'},sp:{fr:{a:'OR ROSE',b:'VERRE AMBRE',c:'UV400',d:'ROND'},en:{a:'ROSE GOLD',b:'AMBER LENS',c:'UV400',d:'ROUND'},ar:{a:'ذهب وردي',b:'عنبر',c:'UV400',d:'دائري'}},price:9800,s:true},
+{id:12,cat:'lunette',n:'Wayfarer Black',br:'LUNETTES · CLASSIQUE',star:true,img:'https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=600&q=85',desc:{fr:'Style intemporel wayfarer. Acetate noir brillant, verres gris gradie.',en:'Timeless wayfarer style. Shiny black acetate, gradient grey lenses.',ar:'ويفرير خالد. أسيتات لامع، عدسات رمادية متدرجة.'},sp:{fr:{a:'ACETATE',b:'BRILLANT',c:'GRADIE',d:'WAYFARER'},en:{a:'ACETATE',b:'SHINY',c:'GRADIENT',d:'WAYFARER'},ar:{a:'أسيتات',b:'لامع',c:'متدرج',d:'ويفرير'}},price:7500,s:true},
+{id:13,cat:'lunette',n:'Cat-Eye Glam',br:'LUNETTES · FEMME',img:'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=85',desc:{fr:'Cat-eye glamour. Acetate ecaille premium, look felin seduisant.',en:'Glamour cat-eye. Premium tortoise acetate, seductive feline look.',ar:'كات آي جلاموري. أسيتات بريميوم، مظهر مثير.'},sp:{fr:{a:'ACETATE',b:'ECAILLE',c:'UV400',d:'CAT-EYE'},en:{a:'ACETATE',b:'TORTOISE',c:'UV400',d:'CAT-EYE'},ar:{a:'أسيتات',b:'سلحفاة',c:'UV400',d:'كات آي'}},price:8900,s:true},
+{id:14,cat:'lunette',n:'Rimless Titanium',br:'LUNETTES · MINIMALISTE',img:'https://images.unsplash.com/photo-1515405295579-ba7b45403f37?w=600&q=85',desc:{fr:'Sans monture titanium ultra-fin. Minimalisme luxueux absolu.',en:'Ultra-thin rimless titanium. Absolute luxurious minimalism.',ar:'بدون إطار تيتانيوم. حد أدنى فاخر مطلق.'},sp:{fr:{a:'TITANIUM',b:'SANS MONTURE',c:'UV400',d:'ULTRA-FIN'},en:{a:'TITANIUM',b:'RIMLESS',c:'UV400',d:'ULTRA-THIN'},ar:{a:'تيتانيوم',b:'بلا إطار',c:'UV400',d:'رفيع'}},price:14000,s:false},
+{id:15,cat:'lunette',n:'Sporty Shield Black',br:'LUNETTES · SPORT',img:'https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=600&q=85',desc:{fr:'Monobouclier sport premium. Verre polycarbonate incassable, look futuriste.',en:'Premium sport shield. Unbreakable polycarbonate lens, futuristic look.',ar:'درع رياضي بريميوم. عدسة بوليكربونات غير قابلة للكسر.'},sp:{fr:{a:'POLYCARBONATE',b:'INCASSABLE',c:'UV400',d:'SPORT'},en:{a:'POLYCARBONATE',b:'UNBREAKABLE',c:'UV400',d:'SPORT'},ar:{a:'بوليكربونات',b:'محكم',c:'UV400',d:'رياضي'}},price:11500,s:true},
+{id:16,cat:'lunette',n:'Hexagon Steel',br:'LUNETTES · FUTURISTE',img:'https://images.unsplash.com/photo-1587751699757-21b0a7c7f5af?w=600&q=85',desc:{fr:'Hexagonales acier inox. Design futuriste avant-gardiste, unique.',en:'Hexagonal stainless steel. Futuristic avant-garde design.',ar:'سداسي فولاذ مقاوم. تصميم مستقبلي فريد.'},sp:{fr:{a:'INOX 316L',b:'HEXAGONE',c:'UV400',d:'FUTURISTE'},en:{a:'316L INOX',b:'HEXAGON',c:'UV400',d:'FUTURIST'},ar:{a:'فولاذ',b:'سداسي',c:'UV400',d:'مستقبلي'}},price:13500,s:true},
+{id:17,cat:'maroquinerie',n:'Bifold Premium',br:'PORTEFEUILLE · CUIR',star:true,img:'https://images.unsplash.com/photo-1627123424574-724758594e93?w=600&q=85',desc:{fr:'Cuir veau pleine fleur. 8 emplacements cartes, RFID, coutures sellier main.',en:'Full-grain calf leather. 8 card slots, RFID, hand saddle stitching.',ar:'جلد عجل كامل الحبة. 8 فتحات بطاقات، RFID.'},sp:{fr:{a:'RFID',b:'CUIR PLEINE',c:'8 CARTES',d:'MAIN'},en:{a:'RFID',b:'FULL-GRAIN',c:'8 CARDS',d:'SADDLE'},ar:{a:'RFID',b:'جلد كامل',c:'8 بطاقات',d:'يدوي'}},price:15000,s:true},
+{id:18,cat:'maroquinerie',n:'Card Holder Ultra Slim',br:'PORTE-CARTES · SLIM',star:true,img:'https://images.unsplash.com/photo-1624913503273-5f9c4e980dba?w=600&q=85',desc:{fr:'Ultra-slim 3mm cuir grain fin. 6 cartes, clip magnetique RFID anti-fraude.',en:'Ultra-slim 3mm fine grain. 6 cards, RFID magnetic clip.',ar:'رفيع 3مم. 6 بطاقات، مشبك مغناطيسي RFID.'},sp:{fr:{a:'3MM',b:'RFID',c:'6 CARTES',d:'MAGNET'},en:{a:'3MM',b:'RFID',c:'6 CARDS',d:'MAGNET'},ar:{a:'3مم',b:'RFID',c:'6 بطاقات',d:'مغناطيس'}},price:12000,s:true},
+{id:19,cat:'maroquinerie',n:'Tote Bag Grand Luxe',br:'SAC · CUIR PLEINE',star:true,img:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=85',desc:{fr:'Cuir pleine fleur naturel tanne veg. Coutures renforcees, pocket zip.',en:'Natural vegetable tanned full-grain leather. Reinforced stitching.',ar:'جلد طبيعي مدباغ نباتياً. خياطة مقواة، جيب سحاب.'},sp:{fr:{a:'TAN VEG.',b:'PLEINE FLEUR',c:'ZIP',d:'RENFORCE'},en:{a:'VEG TAN',b:'FULL-GRAIN',c:'ZIP',d:'REINFORCED'},ar:{a:'دباغ نباتي',b:'جلد كامل',c:'سحاب',d:'مقوى'}},price:28000,s:true},
+{id:20,cat:'maroquinerie',n:'Ceinture Royale',br:'CEINTURE · LUXE',img:'https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=600&q=85',desc:{fr:'Cuir veau, boucle acier dore 24k, coffret cadeau inclus.',en:'Calf leather, 24k gold steel buckle, gift box included.',ar:'جلد عجل، إبزيم ذهبي 24 قيراط، صندوق هدية.'},sp:{fr:{a:'CUIR VEAU',b:'BOUCLE 24K',c:'AJUST.',d:'COFFRET'},en:{a:'CALF',b:'24K BUCKLE',c:'ADJ.',d:'GIFT BOX'},ar:{a:'جلد عجل',b:'إبزيم 24ق',c:'قابل',d:'هدية'}},price:11500,s:true},
+{id:21,cat:'parfum',n:'JPG Le Beau Le Parfum',br:'PARFUM · MAN COPY',star:true,isNew:true,img:'https://images.unsplash.com/photo-1541643600914-78b084683702?w=600&q=85',desc:{fr:'Copy turc 1:1 identique original. Fixation toute la journee, sillage intense. 125ML.',en:'1:1 Turkish copy identical to original. All-day lasting. 125ML.',ar:'كوبي تركي مطابق. ثبات طوال اليوم. 125مل.'},sp:{fr:{a:'125ML',b:'COPY 1:1',c:'FIXATION+',d:'HOMME'},en:{a:'125ML',b:'1:1 COPY',c:'LASTING',d:'HOMME'},ar:{a:'125مل',b:'1:1',c:'ثبات+',d:'رجالي'}},price:8000,s:true},
+{id:22,cat:'parfum',n:'Baccarat Rouge 540',br:'PARFUM · MFK COPY',star:true,img:'https://images.unsplash.com/photo-1583467875522-d746b7d66f59?w=600&q=85',desc:{fr:'Le plus celebre. Jasmin safran & ambre scintillant, signature unique.',en:'The most famous. Saffron jasmine & shimmering amber.',ar:'أشهر عطر. ياسمين زعفران وعنبر متلألئ.'},sp:{fr:{a:'70ML',b:'MFK COPY',c:'UNISEX',d:'AMBRE'},en:{a:'70ML',b:'MFK',c:'UNISEX',d:'AMBER'},ar:{a:'70مل',b:'MFK',c:'للجنسين',d:'عنبر'}},price:10000,s:true},
+{id:23,cat:'parfum',n:'Bleu de Chanel EDP',br:'PARFUM · CHANEL COPY',star:true,img:'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&q=85',desc:{fr:'Fraicheur boisee marine intemporelle. Copy parfaite 1:1.',en:'Timeless marine woody freshness. Perfect 1:1 copy.',ar:'انتعاش خشبي بحري خالد. كوبي مثالي.'},sp:{fr:{a:'100ML',b:'CHANEL',c:'BOISE',d:'HOMME'},en:{a:'100ML',b:'CHANEL',c:'WOODY',d:'HOMME'},ar:{a:'100مل',b:'شانيل',c:'خشبي',d:'رجالي'}},price:7800,s:true},
+{id:24,cat:'parfum',n:'Black Opium EDP YSL',br:'PARFUM · YSL COPY',img:'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600&q=85',desc:{fr:'Accord cafe & vanille. Seduction feminine intense.',en:'Coffee & vanilla accord. Intense feminine seduction.',ar:'قهوة وفانيليا. إغراء أنثوي.'},sp:{fr:{a:'90ML',b:'YSL COPY',c:'GOURMAND',d:'FEMME'},en:{a:'90ML',b:'YSL',c:'GOURMAND',d:'FEMME'},ar:{a:'90مل',b:'YSL',c:'غورمان',d:'نسائي'}},price:7000,s:true}
+];
+
+const TESTI=[
+{stars:5,fr:{t:"J'ai commande la montre Royal Chronograph et elle est arrivee en 24h. Qualite identique a l'original!",a:'Karim B.',c:'Alger'},en:{t:"Ordered Royal Chronograph and it arrived in 24h. Identical quality!",a:'Karim B.',c:'Algiers'},ar:{t:'طلبت ساعة رويال كرونوغراف ووصلت في 24 ساعة. جودة مطابقة!',a:'كريم ب.',c:'الجزائر'}},
+{stars:5,fr:{t:"Les lunettes Aviator Gold sont superbes. Livraison rapide a Oran. Je recommande vivement!",a:'Sara M.',c:'Oran'},en:{t:"The Aviator Gold glasses are superb. Fast delivery to Oran. Highly recommend!",a:'Sara M.',c:'Oran'},ar:{t:'نظارات الأفياتور رائعة. توصيل سريع لوهران. أنصح بها!',a:'سارة م.',c:'وهران'}},
+{stars:5,fr:{t:"Le portefeuille Bifold est d'une qualite exceptionnelle. Livraison rapide. Je reviendrai!",a:'Amira L.',c:'Constantine'},en:{t:"The Bifold wallet is exceptional quality. Fast delivery. I'll be back!",a:'Amira L.',c:'Constantine'},ar:{t:'المحفظة ذات جودة استثنائية. توصيل سريع. سأعود!',a:'أميرة ل.',c:'قسنطينة'}}
+];
+
+/* ── SHOWCASE ── */
+const HP=[PD[0],PD[8],PD[20]];
+const HC={fr:['MONTRE PREMIUM','LUNETTES DE LUXE','PARFUM EXCLUSIF'],en:['PREMIUM WATCH','LUXURY EYEWEAR','EXCLUSIVE PERFUME'],ar:['ساعة بريميوم','نظارة فاخرة','عطر حصري']};
+let hI=0,hT;
+const HI=document.getElementById('HI');
+const HNAV=document.getElementById('HNAV');
+function buildSC(){
+  if(HI){HI.style.opacity='0';setTimeout(()=>{HI.src=HP[hI].img;HI.style.opacity='1'},250)}
+  document.getElementById('HCAT').textContent=HC[L][hI];
+  document.getElementById('HNAME').textContent=HP[hI].n;
+  document.getElementById('HPRICE').textContent='DZD '+HP[hI].price.toLocaleString();
+  HNAV.innerHTML=HP.map((_,i)=>`<button class="scd${i===hI?' on':''}" onclick="setH(${i})" aria-label="Slide ${i+1}"></button>`).join('');
+}
+function setH(i){hI=i;clearInterval(hT);buildSC();hT=setInterval(()=>{hI=(hI+1)%HP.length;buildSC()},5000)}
+function startSC(){HI.style.transition='opacity .3s';buildSC();hT=setInterval(()=>{hI=(hI+1)%HP.length;buildSC()},5000)}
+
+/* ── NAV ── */
+let CP='home';
+function gp(p){
+  if(CP===p)return false;
+  document.querySelectorAll('.page').forEach(x=>x.classList.remove('on'));
+  const el=document.getElementById('p-'+p);if(el){el.classList.add('on');window.scrollTo({top:0,behavior:'smooth'})}
+  document.querySelectorAll('[id^="NL-"]').forEach(a=>a.classList.remove('on'));
+  document.getElementById('NL-'+p)?.classList.add('on');
+  CP=p;if(p==='shop')rShop();if(p==='pop')rPop();
+  setTimeout(initRev,100);return false;
+}
+
+/* ── CARD HTML ── */
+function cardH(p,d=0){
+  const sp=p.sp[L]||p.sp.fr;
+  return`<article class="pcard rv" style="transition-delay:${d}s" onclick="openD(${p.id})" tabindex="0" role="button" aria-label="${p.n}">
+<div class="pci">
+<img src="${p.img}" alt="${p.n}" loading="lazy" decoding="async" width="600" height="600">
+<div class="pci-ov"></div>
+<div class="pbas">
+  <span class="ba ba-c">${p.br.split('·')[0].trim()}</span>
+  <span class="ba ${p.s?'ba-in':'ba-out'}">${p.s?T('pin'):T('pout')}</span>
+  ${p.isNew?`<span class="ba ba-new">${T('pnw')}</span>`:''}
+</div>
+<div class="pchint"><div class="pchint-pill">${T('psee')}</div></div>
+</div>
+<div class="pcb">
+<div class="pcb-meta"><span class="pcb-brand">ISAAC STORE</span><span class="pcb-stars">★★★★★</span></div>
+<div class="pcb-name">${p.n}</div>
+<div class="pcb-desc">${p.desc[L]||p.desc.fr}</div>
+<div class="pcb-foot">
+<div class="pcb-price">DZD ${p.price.toLocaleString()}<small>/ unite</small></div>
+<button class="pcb-add" onclick="event.stopPropagation();addC(${p.id})" ${p.s?'':'disabled'}>${T('padd')}</button>
+</div></div></article>`}
+
+/* ── RENDERS ── */
+let AF='all',AS='d';
+function setPill(f,btn){AF=f;document.querySelectorAll('.fp').forEach(b=>b.classList.remove('on'));if(btn)btn.classList.add('on');else document.querySelector('.fp')?.classList.add('on');rShop()}
+function setSort(v){AS=v;rShop()}
+function rShop(){
+  const g=document.getElementById('SGRID');if(!g)return;
+  let pr=AF==='all'?PD.slice():PD.filter(p=>p.cat===AF);
+  if(AS==='a')pr.sort((a,b)=>a.price-b.price);else if(AS==='z')pr.sort((a,b)=>b.price-a.price);
+  g.innerHTML=pr.map((p,i)=>cardH(p,i%4*.06)).join('');initRev();
+}
+function rPop(){
+  const g=document.getElementById('PGRID');if(!g)return;
+  const pop=PD.filter(p=>p.star);
+  g.innerHTML=pop.map((p,i)=>cardH(p,i%4*.06)).join('');initRev();
+}
+function rFeat(){
+  const g=document.getElementById('FEAT');if(!g)return;
+  const feat=[...PD.filter(p=>p.cat==='montre'&&p.star).slice(0,2),...PD.filter(p=>p.cat==='lunette'&&p.star).slice(0,2),...PD.filter(p=>p.cat==='maroquinerie'&&p.star).slice(0,2)];
+  g.innerHTML=feat.map((p,i)=>cardH(p,i*.07)).join('');initRev();
+}
+function rTesti(){
+  const g=document.getElementById('TG');if(!g)return;
+  g.innerHTML=TESTI.map(tc=>{const d=tc[L]||tc.fr;return`<div class="rv" style="background:var(--g2);border:1px solid var(--b1);border-radius:var(--r2);padding:22px;position:relative;transition:background .2s,border-color .2s,transform .2s" onmouseover="this.style.background='var(--g1)';this.style.borderColor='rgba(255,255,255,.18)';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='var(--g2)';this.style.borderColor='var(--b1)';this.style.transform='none'">
+<div style="font-family:var(--S);font-size:42px;line-height:1;color:rgba(255,255,255,.18);position:absolute;top:6px;left:14px">"</div>
+<div style="color:rgba(250,200,50,.85);font-size:12px;letter-spacing:2px;margin-bottom:10px">${'★'.repeat(tc.stars)}</div>
+<p style="font-size:14px;line-height:1.65;color:var(--w2);margin-bottom:14px;font-weight:300;position:relative;z-index:1">${d.t}</p>
+<div style="font-family:var(--S);font-size:14px;font-weight:800;color:#fff">${d.a}</div>
+<div style="font-size:9px;letter-spacing:2.5px;color:var(--w3);margin-top:3px;text-transform:uppercase;font-weight:500">${d.c}</div>
+</div>`}).join('');initRev();
+}
+function renderAll(){rFeat();rTesti();rPop();rShop();buildSC()}
+
+/* ── DETAIL MODAL ── */
+function openD(id){
+  const p=PD.find(x=>x.id===id);if(!p)return;
+  const sp=p.sp[L]||p.sp.fr;
+  document.getElementById('D_C').innerHTML=`
+<div class="dlyt">
+<div class="dart"><img src="${p.img}" alt="${p.n}" width="820" height="820" loading="lazy" decoding="async"><div class="dart-ov"></div><div class="dart-glow"></div></div>
+<div class="di">
+<div class="di-cat">ISAAC STORE · ${p.cat.toUpperCase()}</div>
+<div class="di-name">${p.n}</div>
+<div class="di-br">${p.br}</div>
+<div class="di-price">DZD ${p.price.toLocaleString()}</div>
+<div class="di-specs">
+<div class="dsp"><div class="dsp-l">${L==='ar'?'مواصفة 1':'SPEC 1'}</div><div class="dsp-v">${sp.a}</div></div>
+<div class="dsp"><div class="dsp-l">${L==='ar'?'مواصفة 2':'SPEC 2'}</div><div class="dsp-v">${sp.b}</div></div>
+<div class="dsp"><div class="dsp-l">${L==='ar'?'مواصفة 3':'SPEC 3'}</div><div class="dsp-v">${sp.c}</div></div>
+<div class="dsp"><div class="dsp-l">${L==='ar'?'المخزون':'STOCK'}</div><div class="dsp-v" style="color:${p.s?'var(--grn)':'var(--red)'}">${p.s?T('pin'):T('pout')}</div></div>
+</div>
+<div class="di-desc">${p.desc[L]||p.desc.fr}</div>
+<div class="di-btns">
+<button class="di-add" onclick="addC(${p.id});closeOv('D_OV')" ${p.s?'':'disabled'}>${T('d_add')}</button>
+<button class="di-wa" onclick="waP(${p.id})"><svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.42A9.96 9.96 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>${T('d_wa')}</button>
+</div></div></div>`;
+  openOv('D_OV');
+}
+
+/* ── CART ── */
+let CART=[];
+function addC(id){
+  const p=PD.find(x=>x.id===id);if(!p||!p.s)return;
+  const ex=CART.find(c=>c.id===id);ex?ex.q++:CART.push({...p,q:1});
+  uBadge();toast(`${p.n} — ${T('t_add')} ✓`);
+}
+function uBadge(){
+  const tot=CART.reduce((s,c)=>s+c.q,0);
+  const cb=document.getElementById('CB');cb.textContent=tot;cb.classList.toggle('on',tot>0);
+}
+function openCart(){renderCart();openOv('C_OV')}
+function renderCart(){
+  const el=document.getElementById('C_C');if(!el)return;
+  const tot=CART.reduce((s,c)=>s+c.q,0);
+  if(!CART.length){
+    el.innerHTML=`<div class="cart-shell"><div class="cart-hd"><div class="cart-hd-row"><div class="cart-hd-title">${T('ct_title')}</div></div></div><div class="cart-body"><div class="csec"><div class="cemp-s"><div class="cemp-ico">🛒</div><p class="cemp-txt">${T('ct_empty')}</p></div></div></div></div>`;return;
+  }
+  const sub=CART.reduce((s,c)=>s+c.price*c.q,0);
+  el.innerHTML=`
+<div class="cart-shell">
+<div class="cart-hd">
+<div class="cart-hd-row"><div class="cart-hd-title">${T('ct_title')}</div><span class="cart-hd-badge">${tot} ${T('ct_count')}</span></div>
+<div class="cart-steps">
+<div class="cs"><div class="cs-n done">✓</div><div class="cs-lbl">${T('ct_items')}</div></div>
+<div class="cs-line"></div>
+<div class="cs"><div class="cs-n active">2</div><div class="cs-lbl">${T('ct_info')}</div></div>
+<div class="cs-line"></div>
+<div class="cs"><div class="cs-n">3</div><div class="cs-lbl">${T('ct_conf')}</div></div>
+</div>
+</div>
+<div class="cart-body">
+<div class="csec">
+<div class="csec-title">${T('ct_items')}</div>
+${CART.map(c=>`<div class="ci">
+<div class="ci-th"><img src="${c.img}" alt="${c.n}" width="56" height="56" loading="lazy" decoding="async"></div>
+<div class="ci-inf"><div class="ci-name">${c.n}</div><div class="ci-price">DZD ${c.price.toLocaleString()} × ${c.q}</div></div>
+<div class="ci-ctrl">
+<button class="cqb" onclick="cQ(${c.id},-1)" aria-label="Decrease">−</button>
+<span class="cqn">${c.q}</span>
+<button class="cqb" onclick="cQ(${c.id},1)" aria-label="Increase">+</button>
+<button class="cidel" onclick="cQ(${c.id},-99)" aria-label="Remove">✕</button>
+</div>
+</div>`).join('')}
+</div>
+<div class="csec">
+<div class="csec-title">${T('ct_info')}</div>
+<div class="mfr">
+<div class="mf"><label>${T('cfmn')}</label><input id="oN" placeholder="${T('phn')}" autocomplete="name"></div>
+<div class="mf"><label>${T('cfmph')}</label><input id="oP" placeholder="${T('php')}" inputmode="tel" autocomplete="tel"></div>
+</div>
+<div class="mf"><label>${T('cfmw')}</label><select id="oW">${W.map(w=>`<option>${w}</option>`).join('')}</select></div>
+<div class="del-t">
+<div class="dopt sel" id="DH" onclick="sD('h')"><div class="dopt-i">🏠</div><div class="dopt-t">${T('d_home')}</div></div>
+<div class="dopt" id="DO" onclick="sD('o')"><div class="dopt-i">📦</div><div class="dopt-t">${T('d_off')}</div></div>
+</div>
+<div class="mf"><label>${T('cfmad')}</label><input id="oA" placeholder="${T('pha')}" autocomplete="street-address"></div>
+</div>
+<div class="csec" style="padding-bottom:0">
+<div class="csec-title">${T('ct_conf')}</div>
+<div class="osum">
+<div class="osr"><span>${T('o_sub')}</span><span>DZD ${sub.toLocaleString()}</span></div>
+<div class="osr"><span>${T('o_del')}</span><span>DZD 500</span></div>
+<div class="osr tot"><span>${T('o_tot')}</span><span>DZD ${(sub+500).toLocaleString()}</span></div>
+</div>
+</div>
+</div>
+<div class="cart-ft">
+<div class="c-sec">🔒 ${L==='ar'?'دفع آمن عند الاستلام':'Paiement securise a la livraison'}</div>
+<button class="c-wa-btn" onclick="waOrder()"><svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.948-1.42A9.96 9.96 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>${T('b_wa')}</button>
+<button class="c-conf-btn" onclick="confO()">${T('b_conf')}</button>
+</div>
+</div>`;
+}
+function cQ(id,d){const it=CART.find(c=>c.id===id);if(!it)return;it.q+=d;if(it.q<=0)CART=CART.filter(c=>c.id!==id);uBadge();renderCart()}
+function sD(m){document.getElementById('DH')?.classList.toggle('sel',m==='h');document.getElementById('DO')?.classList.toggle('sel',m==='o')}
+function confO(){
+  const n=document.getElementById('oN')?.value,p=document.getElementById('oP')?.value;
+  if(!n||!p){toast(T('t_fill'));return}
+  toast(T('t_conf'));CART=[];uBadge();closeOv('C_OV');
+}
+function waOrder(){
+  const n=document.getElementById('oN')?.value||'Client',p=document.getElementById('oP')?.value||'—',w=document.getElementById('oW')?.value||'—';
+  const items=CART.map(c=>`${c.n} ×${c.q} = DZD ${(c.price*c.q).toLocaleString()}`).join('\n');
+  const tot=CART.reduce((s,c)=>s+c.price*c.q,0)+500;
+  window.open(`https://wa.me/213660326134?text=${encodeURIComponent(`ISAAC STORE\n\nNom: ${n}\nTel: ${p}\nWilaya: ${w}\n\n${items}\n\nTotal: DZD ${tot.toLocaleString()}`)}`,'_blank');
+}
+function waP(id){
+  const p=PD.find(x=>x.id===id);if(!p)return;
+  window.open(`https://wa.me/213660326134?text=${encodeURIComponent(`ISAAC STORE\n${p.n}\nDZD ${p.price.toLocaleString()}\n\nBonjour, je voudrais commander.`)}`,'_blank');
+}
+
+/* ── CONTACT ── */
+function sendCon(){
+  const n=document.getElementById('cfN')?.value,p=document.getElementById('cfP')?.value;
+  if(!n||!p){toast(T('t_fill'));return}
+  toast(T('t_sent'));
+  ['cfN','cfP','cfS','cfM'].forEach(id=>{const el=document.getElementById(id);if(el)el.value=''});
+}
+
+/* ── OVERLAYS ── */
+function openOv(id){document.getElementById(id).classList.add('on');document.body.style.overflow='hidden'}
+function closeOv(id){document.getElementById(id).classList.remove('on');document.body.style.overflow=''}
+
+/* ── SEARCH ── */
+function sOpen(){document.getElementById('SOV').classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>document.getElementById('SINP')?.focus(),80)}
+function sClose(){document.getElementById('SOV').classList.remove('on');document.body.style.overflow=''}
+function doSearch(q){
+  const g=document.getElementById('SRES');if(!g)return;
+  if(!q.trim()){g.innerHTML='';return}
+  const r=PD.filter(p=>p.n.toLowerCase().includes(q.toLowerCase())||(p.desc[L]||p.desc.fr).toLowerCase().includes(q.toLowerCase())).slice(0,8);
+  g.innerHTML=r.length?r.map(p=>`<div class="sr-c" onclick="sClose();openD(${p.id})">
+<img src="${p.img}" alt="${p.n}" width="280" height="280" loading="lazy" decoding="async">
+<div class="sr-c-b"><div class="sr-c-n">${p.n}</div><div class="sr-c-p">DZD ${p.price.toLocaleString()}</div></div>
+</div>`).join(''):`<div class="sr-empty">${L==='ar'?'لا توجد نتائج':L==='en'?'No results':'Aucun resultat'}</div>`;
+}
+
+/* ── TOAST ── */
+let tT;
+function toast(m){clearTimeout(tT);document.getElementById('TMSG').textContent=m;document.getElementById('TOAST').classList.add('on');tT=setTimeout(()=>document.getElementById('TOAST').classList.remove('on'),3000)}
+
+/* ── SCROLL NAV (throttled via rAF) ── */
+let sTick=false;
+window.addEventListener('scroll',()=>{
+  if(sTick)return;sTick=true;
+  requestAnimationFrame(()=>{document.getElementById('NAV').classList.toggle('solid',window.scrollY>38);sTick=false})
+},{passive:true});
+
+/* ── DRAWER ── */
+function openDrw(){document.getElementById('DRW').classList.add('open')}
+function closeDrw(){document.getElementById('DRW').classList.remove('open')}
+
+/* ── REVEAL (IntersectionObserver, single instance) ── */
+let revOb;
+function initRev(){
+  if(!revOb){
+    revOb=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');revOb.unobserve(e.target)}})},{threshold:.06,rootMargin:'0px 0px -40px 0px'});
+  }
+  document.querySelectorAll('.rv').forEach(el=>{if(!el.classList.contains('in'))revOb.observe(el)});
+}
+
+/* ── KEYBOARD ── */
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeOv('D_OV');closeOv('C_OV');sClose();closeDrw();closeLD()}
+  if((e.ctrlKey||e.metaKey)&&e.key==='k'){e.preventDefault();sOpen()}
+});
+
+/* ── INIT ── */
+function init(){
+  applyL();
+  setTimeout(initRev,80);
+  setTimeout(()=>{document.getElementById('LDR').classList.add('x');startSC()},1400);
+}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init)}
+else{init()}
+</script>
+</body>
+</html>
